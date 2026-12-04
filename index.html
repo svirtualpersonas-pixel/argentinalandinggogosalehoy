@@ -1755,89 +1755,43 @@ footer {
 
 
 <script>
-document.addEventListener("DOMContentLoaded", function () {
+  // Año automático del pie de página
+  document.getElementById("year").textContent = new Date().getFullYear();
 
-    // MENÚ RESPONSIVE
-    const menuToggle = document.getElementById("menuToggle");
-    const navLinks = document.getElementById("navLinks");
+  // Redirección por país:
+  // Estados Unidos (US) -> ingles.html
+  // Argentina y demás países -> esta página en español.
+  (async function detectarPais() {
+    const params = new URLSearchParams(window.location.search);
 
-    if (menuToggle && navLinks) {
-        menuToggle.addEventListener("click", function () {
-            const isOpen = navLinks.classList.toggle("active");
+    // Permite que el visitante elija permanecer en español.
+    if (params.get("lang") === "es") return;
 
-            menuToggle.setAttribute("aria-expanded", String(isOpen));
-            menuToggle.setAttribute(
-                "aria-label",
-                isOpen ? "Cerrar menú" : "Abrir menú"
-            );
-            menuToggle.textContent = isOpen ? "✕" : "☰";
-        });
-
-        document.querySelectorAll(".nav-links a").forEach(function (link) {
-            link.addEventListener("click", function () {
-                navLinks.classList.remove("active");
-                menuToggle.setAttribute("aria-expanded", "false");
-                menuToggle.setAttribute("aria-label", "Abrir menú");
-                menuToggle.textContent = "☰";
-            });
-        });
+    // Permite abrir manualmente la versión en inglés.
+    if (params.get("lang") === "en") {
+      window.location.replace("ingles.html");
+      return;
     }
 
-    // AÑO AUTOMÁTICO
-    const year = document.getElementById("year");
-    if (year) {
-        year.textContent = new Date().getFullYear();
-    }
-
-    // IDIOMA Y REDIRECCIÓN
-    const languageLink = document.getElementById("languageLink");
-
-    if (languageLink) {
-        languageLink.addEventListener("click", function () {
-            try {
-                sessionStorage.setItem("aelis_language_choice", "en");
-            } catch (error) {}
-        });
-    }
-
-    const currentPath = window.location.pathname.toLowerCase();
-
-    // Solo ejecutar en la página principal en español
-    const isSpanishPage =
-        currentPath === "/" ||
-        currentPath.endsWith("/index.html") ||
-        currentPath.endsWith("/");
-
-    if (!isSpanishPage) return;
-
-    let manualChoice = "";
-
+    // Solo se ejecuta desde la página principal en español.
     try {
-        manualChoice = sessionStorage.getItem("aelis_language_choice") || "";
-    } catch (error) {}
+      const respuesta = await fetch("https://ipapi.co/json/", {
+        headers: { "Accept": "application/json" },
+        signal: AbortSignal.timeout(3000)
+      });
 
-    // Respetar la elección manual del visitante
-    if (manualChoice === "es") return;
+      if (!respuesta.ok) return;
 
-    if (manualChoice === "en") {
+      const datos = await respuesta.json();
+
+      if (datos.country_code === "US") {
         window.location.replace("ingles.html");
-        return;
+      }
+    } catch (error) {
+      // Si falla la detección, la página continúa en español.
+      console.info("No se pudo detectar el país; se mantiene la versión en español.");
     }
-
-    // Detectar el idioma preferido del navegador
-    const languages = navigator.languages || [
-        navigator.language || ""
-    ];
-
-    const prefersEnglish = languages.some(function (language) {
-        return /^en(-|$)/i.test(language);
-    });
-
-    if (prefersEnglish) {
-        window.location.replace("ingles.html");
-    }
-
-});
+  })();
 </script>
 
 

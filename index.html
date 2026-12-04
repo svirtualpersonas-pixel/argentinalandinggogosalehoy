@@ -4,14 +4,14 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Argentina en Línea | Información sobre Internet y Tecnología</title>
+<title>Argentina en Línea Internet Super | Portal Informativo</title>
 
-<meta name="description" content="Portal educativo e independiente con información sobre internet, conectividad, redes, infraestructura digital y tecnología en Argentina.">
+<meta name="description" content="Portal informativo independiente sobre internet, conectividad, redes, infraestructura digital y tecnología en Argentina.">
 <meta name="robots" content="index, follow">
-<meta name="author" content="Argentina en Línea">
+<meta name="author" content="Argentina en Línea Internet Super">
 <meta name="theme-color" content="#0756A5">
 
-<!-- REEMPLAZAR POR EL DOMINIO REAL ANTES DE PUBLICAR -->
+<!-- REEMPLAZAR POR EL DOMINIO REAL -->
 <link rel="canonical" href="https://TU-DOMINIO-REAL.com/">
 <link rel="alternate" hreflang="es-AR" href="https://TU-DOMINIO-REAL.com/">
 <link rel="alternate" hreflang="en" href="https://TU-DOMINIO-REAL.com/ingles.html">
@@ -175,6 +175,7 @@ header {
     font-weight:bold;
     color:var(--blue);
     white-space:nowrap;
+    transition:.2s;
 }
 
 .language:hover {
@@ -257,10 +258,10 @@ header {
 
 .hero-notice {
     display:inline-block;
-    padding:10px 14px;
+    padding:11px 14px;
     border-left:3px solid var(--turquoise);
     background:rgba(255,255,255,.10);
-    color:#fff;
+    color:white;
     font-size:12px;
     margin-bottom:25px;
 }
@@ -464,6 +465,11 @@ section {
     height:100%;
     display:block;
     object-fit:cover;
+    transition:.4s;
+}
+
+.card:hover .card-image img {
+    transform:scale(1.05);
 }
 
 .card-content {
@@ -644,13 +650,29 @@ section {
     font-size:13px;
 }
 
+.contact-data {
+    margin-top:18px;
+    padding:20px;
+    background:white;
+    border:1px solid var(--border);
+    border-radius:8px;
+}
+
+.contact-data p {
+    margin:8px 0;
+}
+
 .contact-email {
     display:inline-block;
-    margin-top:16px;
+    margin-top:5px;
     color:var(--blue);
-    font-size:14px;
+    font-size:15px;
     font-weight:bold;
     overflow-wrap:anywhere;
+}
+
+.contact-email:hover {
+    text-decoration:underline;
 }
 
 /* LEGAL */
@@ -762,6 +784,7 @@ footer {
 }
 
 @media(max-width:720px) {
+
     .topbar-content {
         justify-content:center;
         text-align:center;
@@ -870,6 +893,7 @@ footer {
 }
 
 @media(max-width:420px) {
+
     .logo-name {
         font-size:12px;
     }
@@ -901,26 +925,35 @@ footer {
 
 <body>
 
+<!-- BARRA SUPERIOR -->
+
 <div class="topbar">
     <div class="container topbar-content">
         <span>Argentina | Información sobre internet y tecnología digital</span>
-        <span>Portal educativo independiente</span>
+        <span>Portal informativo independiente</span>
     </div>
 </div>
+
+<!-- ENCABEZADO -->
 
 <header>
     <div class="container navbar">
 
-        <a href="#inicio" class="logo" aria-label="Argentina en Línea, inicio">
+        <a href="#inicio" class="logo" aria-label="Ir al inicio">
+
             <div class="logo-icon">A</div>
+
             <div>
                 <div class="logo-name">
-                    ARGENTINA EN LÍNEA <span>INTERNET SUPER</span>
+                    ARGENTINA EN LÍNEA
+                    <span>INTERNET SUPER</span>
                 </div>
+
                 <span class="logo-subtitle">
                     PORTAL INFORMATIVO INDEPENDIENTE
                 </span>
             </div>
+
         </a>
 
         <button class="menu-toggle"
@@ -931,7 +964,7 @@ footer {
 
         <ul class="nav-links" id="navLinks">
             <li><a href="#inicio">Inicio</a></li>
-            <li><a href="#nosotros">Acerca del portal</a></li>
+            <li><a href="#nosotros">Información</a></li>
             <li><a href="#temas">Internet</a></li>
             <li><a href="#conectividad">Conectividad</a></li>
             <li><a href="#tecnologia">Tecnología</a></li>
@@ -939,7 +972,7 @@ footer {
         </ul>
 
         <a href="ingles.html" class="language">
-            ENGLISH
+            ENGLISH ↗
         </a>
 
     </div>
@@ -950,7 +983,9 @@ footer {
 <!-- PORTADA -->
 
 <section class="hero" id="inicio">
+
     <div class="container">
+
         <div class="hero-content">
 
             <div class="eyebrow">
@@ -964,33 +999,39 @@ footer {
 
             <p class="hero-description">
                 Un portal educativo con contenidos generales
-                sobre internet, redes, conectividad, infraestructura
+                sobre internet, conectividad, redes, infraestructura
                 tecnológica y evolución de las comunicaciones
                 en Argentina.
             </p>
 
             <div class="hero-notice">
-                Sitio informativo independiente. No vendemos planes
-                de internet ni prestamos servicios de telecomunicaciones.
+                Sitio informativo independiente. No vendemos
+                planes de internet ni prestamos servicios
+                de telecomunicaciones.
             </div>
 
             <div class="hero-buttons">
+
                 <a href="#temas" class="btn btn-primary">
                     Explorar contenidos
                 </a>
 
                 <a href="#nosotros" class="btn btn-outline">
-                    Acerca del portal
+                    Conocer el portal
                 </a>
+
             </div>
 
         </div>
+
     </div>
+
 </section>
 
 <!-- FRANJA INFORMATIVA -->
 
 <div class="info-strip">
+
     <div class="container info-grid">
 
         <div class="info-item">
@@ -1018,19 +1059,23 @@ footer {
         </div>
 
     </div>
+
 </div>
 
 <!-- SOBRE EL PORTAL -->
 
 <section id="nosotros">
+
     <div class="container about-grid">
 
         <div class="about-text">
 
-            <div class="section-label">Acerca del portal</div>
+            <div class="section-label">
+                Sobre nuestro portal
+            </div>
 
             <h2 class="section-title">
-                Un espacio de información sobre internet y comunicaciones
+                Información sobre internet y las comunicaciones
             </h2>
 
             <p>
@@ -1041,10 +1086,16 @@ footer {
             </p>
 
             <p>
-                El contenido está orientado a explicar conceptos,
-                describir tecnologías y facilitar la comprensión
-                de los sistemas que permiten la comunicación
-                y el intercambio de información en línea.
+                Nuestro contenido está orientado a explicar
+                conceptos, describir tecnologías y facilitar
+                la comprensión de los sistemas que permiten
+                la comunicación y el intercambio de información.
+            </p>
+
+            <p>
+                El objetivo del sitio es facilitar el acceso
+                a información clara y organizada para comprender
+                mejor el funcionamiento del entorno digital.
             </p>
 
             <p>
@@ -1053,14 +1104,8 @@ footer {
                 redes y no representa a empresas de telecomunicaciones.
             </p>
 
-            <p>
-                Las referencias a tecnologías, productos o nombres
-                de terceros se utilizan únicamente con fines
-                descriptivos o educativos.
-            </p>
-
             <a href="#tecnologia" class="btn btn-primary">
-                Explorar tecnología
+                Descubrir tecnología
             </a>
 
         </div>
@@ -1071,15 +1116,20 @@ footer {
         </div>
 
     </div>
+
 </section>
 
 <!-- TEMAS PRINCIPALES -->
 
 <section class="topics" id="temas">
+
     <div class="container">
 
         <div class="center">
-            <div class="section-label">Áreas de conocimiento</div>
+
+            <div class="section-label">
+                Áreas de conocimiento
+            </div>
 
             <h2 class="section-title">
                 Conceptos fundamentales de internet
@@ -1088,13 +1138,15 @@ footer {
             <p class="section-description">
                 Conoce los componentes y principios que intervienen
                 en el funcionamiento de las redes y los servicios
-                digitales que utilizamos cotidianamente.
+                digitales utilizados cotidianamente.
             </p>
+
         </div>
 
         <div class="cards-grid">
 
             <article class="card">
+
                 <div class="card-image">
                     <img
                     src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=850&q=80"
@@ -1103,7 +1155,9 @@ footer {
                 </div>
 
                 <div class="card-content">
+
                     <h3>Fundamentos de internet</h3>
+
                     <p>
                         Internet es una red global de redes
                         interconectadas. Su funcionamiento depende
@@ -1111,10 +1165,13 @@ footer {
                         sistemas de direccionamiento y servidores
                         que permiten intercambiar información.
                     </p>
+
                 </div>
+
             </article>
 
             <article class="card">
+
                 <div class="card-image">
                     <img
                     src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=850&q=80"
@@ -1123,17 +1180,22 @@ footer {
                 </div>
 
                 <div class="card-content">
+
                     <h3>Infraestructura digital</h3>
+
                     <p>
                         Los centros de datos reúnen equipos,
                         sistemas de almacenamiento, redes y
                         mecanismos de energía y refrigeración
                         que permiten alojar y procesar información.
                     </p>
+
                 </div>
+
             </article>
 
             <article class="card">
+
                 <div class="card-image">
                     <img
                     src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=850&q=80"
@@ -1142,27 +1204,37 @@ footer {
                 </div>
 
                 <div class="card-content">
+
                     <h3>Comunicación digital</h3>
+
                     <p>
                         Las herramientas de comunicación digital
                         permiten intercambiar mensajes, documentos
                         y contenidos mediante plataformas y redes
                         conectadas.
                     </p>
+
                 </div>
+
             </article>
 
         </div>
+
     </div>
+
 </section>
 
 <!-- CONECTIVIDAD -->
 
 <section id="conectividad">
+
     <div class="container">
 
         <div class="center">
-            <div class="section-label">Redes y comunicaciones</div>
+
+            <div class="section-label">
+                Redes y comunicaciones
+            </div>
 
             <h2 class="section-title">
                 Tecnologías de conectividad
@@ -1173,6 +1245,7 @@ footer {
                 protocolos y sistemas que permiten conectar
                 dispositivos y redes.
             </p>
+
         </div>
 
         <div class="connectivity-grid">
@@ -1251,15 +1324,20 @@ footer {
             </article>
 
         </div>
+
     </div>
+
 </section>
 
 <!-- TECNOLOGÍA -->
 
 <section class="technology" id="tecnologia">
+
     <div class="container">
 
-        <div class="section-label">Transformación digital</div>
+        <div class="section-label">
+            Transformación digital
+        </div>
 
         <h2 class="section-title">
             Tecnología e innovación
@@ -1274,7 +1352,9 @@ footer {
 
             <article class="tech-item">
                 <span>01</span>
+
                 <h3>Computación en la nube</h3>
+
                 <p>
                     Permite utilizar recursos informáticos,
                     almacenamiento y capacidad de procesamiento
@@ -1284,7 +1364,9 @@ footer {
 
             <article class="tech-item">
                 <span>02</span>
+
                 <h3>Internet de las cosas</h3>
+
                 <p>
                     Describe dispositivos físicos que incorporan
                     sensores y conectividad para recopilar
@@ -1294,7 +1376,9 @@ footer {
 
             <article class="tech-item">
                 <span>03</span>
+
                 <h3>Seguridad informática</h3>
+
                 <p>
                     Incluye principios y herramientas orientados
                     a proteger información, sistemas y dispositivos
@@ -1303,15 +1387,20 @@ footer {
             </article>
 
         </div>
+
     </div>
+
 </section>
 
 <!-- ARGENTINA -->
 
 <section id="argentina">
+
     <div class="container">
 
-        <div class="section-label">Contexto tecnológico</div>
+        <div class="section-label">
+            Contexto tecnológico
+        </div>
 
         <h2 class="section-title">
             Internet y conectividad en Argentina
@@ -1325,6 +1414,7 @@ footer {
         </p>
 
         <div class="argentina-box">
+
             <h3>Infraestructura y acceso</h3>
 
             <p>
@@ -1338,18 +1428,24 @@ footer {
                 estos conceptos y no proporciona cobertura,
                 disponibilidad ni cotizaciones de proveedores.
             </p>
+
         </div>
 
     </div>
+
 </section>
 
-<!-- FAQ -->
+<!-- PREGUNTAS FRECUENTES -->
 
 <section class="faq" id="preguntas">
+
     <div class="container">
 
         <div class="center">
-            <div class="section-label">Centro de información</div>
+
+            <div class="section-label">
+                Centro de información
+            </div>
 
             <h2 class="section-title">
                 Preguntas frecuentes sobre internet
@@ -1359,12 +1455,14 @@ footer {
                 Respuestas educativas a preguntas generales
                 sobre redes y tecnología digital.
             </p>
+
         </div>
 
         <div class="faq-list">
 
             <details>
                 <summary>¿Qué es internet?</summary>
+
                 <p>
                     Internet es una red mundial de redes
                     interconectadas que permite intercambiar
@@ -1375,6 +1473,7 @@ footer {
 
             <details>
                 <summary>¿Qué es la fibra óptica?</summary>
+
                 <p>
                     Es un medio de transmisión que utiliza
                     filamentos de vidrio o plástico para
@@ -1385,6 +1484,7 @@ footer {
 
             <details>
                 <summary>¿Qué diferencia existe entre Wi-Fi e internet?</summary>
+
                 <p>
                     Wi-Fi es una tecnología de conexión
                     inalámbrica entre dispositivos y una red
@@ -1395,6 +1495,7 @@ footer {
 
             <details>
                 <summary>¿Qué es una dirección IP?</summary>
+
                 <p>
                     Es un identificador utilizado para reconocer
                     dispositivos o interfaces dentro de redes
@@ -1404,6 +1505,7 @@ footer {
 
             <details>
                 <summary>¿Qué función cumple un servidor?</summary>
+
                 <p>
                     Un servidor es un sistema informático que
                     proporciona información, recursos o
@@ -1414,6 +1516,7 @@ footer {
 
             <details>
                 <summary>¿Este portal vende servicios de internet?</summary>
+
                 <p>
                     No. Este sitio tiene una finalidad
                     exclusivamente informativa y educativa.
@@ -1425,6 +1528,7 @@ footer {
 
             <details>
                 <summary>¿El portal pertenece a un proveedor de internet?</summary>
+
                 <p>
                     El portal se presenta como un sitio
                     informativo independiente. La publicación
@@ -1435,25 +1539,32 @@ footer {
             </details>
 
         </div>
+
     </div>
+
 </section>
 
 <!-- CONTACTO -->
 
 <section class="contact" id="contacto">
+
     <div class="container">
 
         <div class="center">
-            <div class="section-label">Comunicación</div>
+
+            <div class="section-label">
+                Comunicación
+            </div>
 
             <h2 class="section-title">
-                Contacto del portal
+                Contacto e información del portal
             </h2>
 
             <p class="section-description">
-                Canal destinado a consultas relacionadas
-                con la información y los contenidos publicados.
+                Canal de comunicación para consultas relacionadas
+                con los contenidos y el funcionamiento del sitio.
             </p>
+
         </div>
 
         <div class="contact-panel">
@@ -1461,40 +1572,57 @@ footer {
             <h3>Argentina en Línea Internet Super</h3>
 
             <p>
-                Para consultas sobre el contenido del sitio,
-                puedes comunicarte mediante el correo electrónico
-                administrado por el responsable del portal.
+                Portal informativo independiente sobre internet,
+                conectividad, infraestructura digital y tecnología.
             </p>
 
-            <!-- REEMPLAZAR ESTE CORREO POR UNO REAL Y FUNCIONAL -->
-            <a class="contact-email"
-               href="mailto:REEMPLAZAR-POR-CORREO-REAL">
-               REEMPLAZAR-POR-CORREO-REAL
-            </a>
+            <div class="contact-data">
 
-            <p style="margin-top:16px">
-                Este canal es para consultas editoriales e
-                informativas. No se reciben solicitudes de
-                contratación de servicios de internet.
+                <p>
+                    <strong>Representante legal:</strong><br>
+                    DAVID ADAN NUÑEZ
+                </p>
+
+                <p>
+                    <strong>Correo electrónico:</strong>
+                </p>
+
+                <a class="contact-email"
+                   href="mailto:tl438402@gmail.com">
+                    tl438402@gmail.com
+                </a>
+
+            </div>
+
+            <p style="margin-top:18px">
+                Este canal está destinado a consultas informativas
+                y editoriales relacionadas con el portal.
+                El sitio no comercializa planes de internet
+                ni presta servicios de telecomunicaciones.
             </p>
 
         </div>
+
     </div>
+
 </section>
 
 <!-- POLÍTICAS -->
 
 <section class="legal" id="politicas">
+
     <div class="container">
 
-        <div class="section-label">Transparencia y condiciones</div>
+        <div class="section-label">
+            Transparencia y condiciones
+        </div>
 
         <h2 class="section-title">
-            Políticas del sitio web
+            Políticas y condiciones del sitio
         </h2>
 
         <p class="section-description">
-            Información sobre el propósito del portal,
+            Información sobre la finalidad del portal,
             la navegación y el tratamiento de datos.
         </p>
 
@@ -1512,6 +1640,14 @@ footer {
                 </p>
 
                 <p>
+                    El responsable del portal es DAVID ADAN NUÑEZ,
+                    quien figura como representante legal.
+                    Para consultas relacionadas con el sitio,
+                    los visitantes pueden comunicarse mediante
+                    el correo electrónico tl438402@gmail.com.
+                </p>
+
+                <p>
                     El portal no es un proveedor de internet,
                     no comercializa planes, no presta servicios
                     de telecomunicaciones y no actúa como
@@ -1521,8 +1657,8 @@ footer {
                 <p>
                     Las marcas, nombres y tecnologías de terceros
                     que puedan mencionarse se utilizan con fines
-                    descriptivos. Su mención no implica patrocinio,
-                    representación ni afiliación.
+                    descriptivos o educativos. Su mención no
+                    implica patrocinio, representación ni afiliación.
                 </p>
             </details>
 
@@ -1683,19 +1819,23 @@ footer {
             </details>
 
         </div>
+
     </div>
+
 </section>
 
 </main>
 
-<!-- FOOTER -->
+<!-- PIE DE PÁGINA -->
 
 <footer>
+
     <div class="container">
 
         <div class="footer-grid">
 
             <div>
+
                 <div class="footer-logo">
                     ARGENTINA EN LÍNEA
                     <span>INTERNET SUPER</span>
@@ -1707,31 +1847,38 @@ footer {
                     infraestructura de redes y tecnología digital.
                     No comercializa servicios de telecomunicaciones.
                 </p>
+
             </div>
 
             <div class="footer-column">
+
                 <h3>Navegación</h3>
+
                 <a href="#inicio">Inicio</a>
-                <a href="#nosotros">Acerca del portal</a>
+                <a href="#nosotros">Información</a>
                 <a href="#temas">Internet</a>
                 <a href="#conectividad">Conectividad</a>
                 <a href="#tecnologia">Tecnología</a>
                 <a href="#preguntas">Preguntas frecuentes</a>
+
             </div>
 
             <div class="footer-column">
-                <h3>Información</h3>
+
+                <h3>Información legal</h3>
+
                 <a href="#politicas">Privacidad</a>
                 <a href="#politicas">Cookies</a>
-                <a href="#politicas">Términos de uso</a>
-                <a href="#politicas">Independencia</a>
+                <a href="#politicas">Términos y condiciones</a>
                 <a href="#contacto">Contacto</a>
                 <a href="ingles.html">English version</a>
+
             </div>
 
         </div>
 
         <div class="footer-bottom">
+
             <span>
                 © <span id="year"></span>
                 Argentina en Línea Internet Super.
@@ -1740,9 +1887,11 @@ footer {
             <span>
                 Argentina · Portal informativo independiente
             </span>
+
         </div>
 
     </div>
+
 </footer>
 
 <script>
@@ -1755,9 +1904,14 @@ const menuToggle = document.getElementById("menuToggle");
 const navLinks = document.getElementById("navLinks");
 
 menuToggle.addEventListener("click", function () {
+
     const isOpen = navLinks.classList.toggle("active");
 
-    menuToggle.setAttribute("aria-expanded", String(isOpen));
+    menuToggle.setAttribute(
+        "aria-expanded",
+        String(isOpen)
+    );
+
     menuToggle.setAttribute(
         "aria-label",
         isOpen ? "Cerrar menú" : "Abrir menú"
@@ -1768,12 +1922,18 @@ menuToggle.addEventListener("click", function () {
 
 // Cerrar menú al seleccionar un enlace
 navLinks.querySelectorAll("a").forEach(function(link) {
+
     link.addEventListener("click", function() {
+
         navLinks.classList.remove("active");
+
         menuToggle.setAttribute("aria-expanded", "false");
         menuToggle.setAttribute("aria-label", "Abrir menú");
+
         menuToggle.textContent = "☰";
+
     });
+
 });
 </script>
 

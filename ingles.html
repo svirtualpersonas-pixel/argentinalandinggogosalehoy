@@ -1,829 +1,923 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Argentina en Línea Internet Super | Digital Connectivity</title>
+<title>Argentina en Línea Internet Super | Information Portal</title>
 
-<meta name="description" content="Argentina en Línea Internet Super is an independent informational website about internet technology, digital connectivity, telecommunications and online services.">
-
+<meta name="description" content="Independent information portal about the internet, connectivity, networks, digital infrastructure and technology in Argentina.">
 <meta name="robots" content="index, follow">
 <meta name="author" content="Argentina en Línea Internet Super">
 <meta name="theme-color" content="#0756A5">
 
+<!-- REPLACE WITH YOUR ACTUAL DOMAIN -->
+<link rel="canonical" href="https://TU-DOMINIO-REAL.com/ingles.html">
+<link rel="alternate" hreflang="es-AR" href="https://TU-DOMINIO-REAL.com/">
+<link rel="alternate" hreflang="en" href="https://TU-DOMINIO-REAL.com/ingles.html">
+<link rel="alternate" hreflang="x-default" href="https://TU-DOMINIO-REAL.com/">
+
 <style>
 :root {
-    --blue: #0756A5;
-    --blue-dark: #06366C;
-    --turquoise: #00B9C7;
-    --turquoise-light: #E5FAFB;
-    --white: #FFFFFF;
-    --background: #F4F8FC;
-    --text: #26384D;
-    --muted: #718096;
-    --border: #E1EAF2;
-    --red: #E63850;
-    --shadow: 0 10px 35px rgba(7,55,105,.09);
+    --blue:#0756A5;
+    --blue-dark:#073467;
+    --blue-light:#EAF4FF;
+    --turquoise:#00B9B0;
+    --turquoise-light:#E5FAF8;
+    --white:#FFFFFF;
+    --background:#F5F8FC;
+    --text:#243447;
+    --muted:#718096;
+    --border:#E3EAF2;
+    --shadow:0 12px 35px rgba(7,54,103,.09);
 }
 
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
 }
 
 html {
-    scroll-behavior: smooth;
-    scroll-padding-top: 90px;
+    scroll-behavior:smooth;
+    scroll-padding-top:95px;
 }
 
 body {
-    font-family: Arial, Helvetica, sans-serif;
-    background: var(--white);
-    color: var(--text);
-    line-height: 1.65;
+    font-family:Arial,Helvetica,sans-serif;
+    background:var(--white);
+    color:var(--text);
+    line-height:1.7;
 }
 
 a {
-    text-decoration: none;
-    color: inherit;
+    text-decoration:none;
+    color:inherit;
 }
 
 button {
-    font-family: inherit;
+    font-family:inherit;
 }
 
 .container {
-    width: min(1160px, 92%);
-    margin: auto;
+    width:min(1160px,92%);
+    margin:auto;
 }
 
-/* TOP BAR */
+/* TOPBAR */
 
 .topbar {
-    background: var(--blue-dark);
-    color: white;
-    font-size: 12px;
-    padding: 8px 0;
+    background:var(--blue-dark);
+    color:white;
+    font-size:11px;
+    padding:8px 0;
 }
 
 .topbar-content {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 15px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:15px;
 }
 
 /* HEADER */
 
 header {
-    position: sticky;
-    top: 0;
-    z-index: 1000;
-    background: white;
-    border-bottom: 1px solid var(--border);
+    position:sticky;
+    top:0;
+    z-index:1000;
+    background:white;
+    border-bottom:1px solid var(--border);
 }
 
 .navbar {
-    min-height: 78px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 20px;
+    min-height:80px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:20px;
 }
 
 .logo {
-    display: flex;
-    align-items: center;
-    gap: 11px;
-    flex-shrink: 0;
+    display:flex;
+    align-items:center;
+    gap:11px;
+    flex-shrink:0;
 }
 
-.logo-symbol {
-    width: 46px;
-    height: 46px;
-    border-radius: 10px;
-    background: var(--blue);
-    border-bottom: 4px solid var(--turquoise);
-    color: white;
-    display: grid;
-    place-items: center;
-    font-size: 23px;
-    font-weight: 900;
+.logo-icon {
+    width:46px;
+    height:46px;
+    background:linear-gradient(135deg,var(--blue),#087FC9);
+    color:white;
+    border-radius:11px;
+    display:grid;
+    place-items:center;
+    font-size:23px;
+    font-weight:900;
+    position:relative;
+    overflow:hidden;
+}
+
+.logo-icon::after {
+    content:"";
+    position:absolute;
+    width:25px;
+    height:4px;
+    background:var(--turquoise);
+    bottom:0;
+    left:0;
 }
 
 .logo-name {
-    color: var(--blue);
-    font-size: 17px;
-    font-weight: 900;
-    line-height: 1.2;
+    font-size:16px;
+    font-weight:900;
+    color:var(--blue-dark);
+    line-height:1.2;
+    letter-spacing:-.5px;
 }
 
 .logo-name span {
-    color: var(--turquoise);
+    color:var(--turquoise);
 }
 
 .logo-subtitle {
-    display: block;
-    font-size: 9px;
-    color: var(--muted);
-    letter-spacing: 1.5px;
-    margin-top: 4px;
+    display:block;
+    font-size:8px;
+    color:var(--muted);
+    letter-spacing:1.3px;
+    margin-top:5px;
 }
 
 .nav-links {
-    list-style: none;
-    display: flex;
-    align-items: center;
-    gap: 22px;
+    list-style:none;
+    display:flex;
+    align-items:center;
+    gap:20px;
 }
 
 .nav-links a {
-    font-size: 12px;
-    font-weight: bold;
-    color: var(--text);
-    transition: .2s;
+    font-size:12px;
+    font-weight:bold;
+    color:var(--text);
+    transition:.2s;
 }
 
 .nav-links a:hover {
-    color: var(--turquoise);
+    color:var(--turquoise);
 }
 
 .language {
-    padding: 9px 12px;
-    border: 1px solid var(--border);
-    border-radius: 6px;
-    color: var(--blue);
-    font-size: 12px;
-    font-weight: bold;
-    white-space: nowrap;
+    border:1px solid var(--border);
+    padding:9px 12px;
+    border-radius:6px;
+    font-size:11px;
+    font-weight:bold;
+    color:var(--blue);
+    white-space:nowrap;
+    transition:.2s;
+}
+
+.language:hover {
+    background:var(--blue-light);
 }
 
 .menu-toggle {
-    display: none;
-    width: 42px;
-    height: 42px;
-    background: var(--blue);
-    border: none;
-    border-radius: 6px;
-    color: white;
-    font-size: 22px;
-    cursor: pointer;
+    display:none;
+    width:42px;
+    height:42px;
+    border:none;
+    border-radius:7px;
+    background:var(--blue);
+    color:white;
+    font-size:23px;
+    cursor:pointer;
 }
 
 /* HERO */
 
 .hero {
-    min-height: 550px;
-    position: relative;
-    display: flex;
-    align-items: center;
-    overflow: hidden;
-
+    position:relative;
+    min-height:570px;
+    display:flex;
+    align-items:center;
+    overflow:hidden;
     background:
-    linear-gradient(
-        90deg,
-        rgba(4,35,75,.96),
-        rgba(5,64,120,.86),
-        rgba(0,145,170,.35)
-    ),
+    linear-gradient(90deg,
+    rgba(5,39,81,.96) 0%,
+    rgba(5,64,120,.88) 48%,
+    rgba(5,64,120,.40) 100%),
     url("https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1800&q=85")
     center/cover no-repeat;
 }
 
 .hero::before {
-    content: "";
-    position: absolute;
-    width: 6px;
-    height: 100%;
-    background: var(--turquoise);
-    left: 0;
-    top: 0;
+    content:"";
+    position:absolute;
+    width:6px;
+    height:100%;
+    left:0;
+    top:0;
+    background:var(--turquoise);
 }
 
 .hero-content {
-    position: relative;
-    z-index: 2;
-    max-width: 720px;
-    padding: 90px 0;
-    color: white;
+    max-width:720px;
+    position:relative;
+    z-index:2;
+    padding:90px 0;
+    color:white;
 }
 
 .eyebrow {
-    color: #62E4E9;
-    font-size: 12px;
-    font-weight: bold;
-    letter-spacing: 3px;
-    margin-bottom: 18px;
-    text-transform: uppercase;
+    color:#55E5DA;
+    text-transform:uppercase;
+    letter-spacing:3px;
+    font-size:11px;
+    font-weight:bold;
+    margin-bottom:20px;
 }
 
 .hero h1 {
-    font-size: clamp(37px,5.5vw,65px);
-    line-height: 1.08;
-    letter-spacing: -2px;
-    margin-bottom: 22px;
+    font-size:clamp(36px,5.5vw,65px);
+    line-height:1.09;
+    letter-spacing:-2px;
+    margin-bottom:22px;
 }
 
 .hero h1 span {
-    color: #35D4D9;
+    color:#37DDD2;
 }
 
 .hero-description {
-    max-width: 600px;
-    color: #E1F1FC;
-    font-size: 15px;
-    margin-bottom: 30px;
+    max-width:620px;
+    color:#E2EDF9;
+    font-size:15px;
+    margin-bottom:25px;
+}
+
+.hero-notice {
+    display:inline-block;
+    padding:11px 14px;
+    border-left:3px solid var(--turquoise);
+    background:rgba(255,255,255,.10);
+    color:white;
+    font-size:12px;
+    margin-bottom:25px;
 }
 
 .hero-buttons {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 13px;
+    display:flex;
+    flex-wrap:wrap;
+    gap:13px;
 }
 
 .btn {
-    display: inline-flex;
-    justify-content: center;
-    align-items: center;
-    padding: 13px 23px;
-    border-radius: 5px;
-    font-size: 13px;
-    font-weight: bold;
-    transition: .2s;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    padding:13px 23px;
+    border-radius:5px;
+    font-size:12px;
+    font-weight:bold;
+    transition:.2s;
 }
 
 .btn-primary {
-    background: var(--turquoise);
-    color: var(--blue-dark);
+    background:var(--turquoise);
+    color:var(--blue-dark);
 }
 
 .btn-primary:hover {
-    background: white;
-    transform: translateY(-2px);
+    background:#30D6CB;
+    transform:translateY(-2px);
 }
 
 .btn-outline {
-    border: 1px solid rgba(255,255,255,.7);
-    color: white;
+    color:white;
+    border:1px solid rgba(255,255,255,.7);
 }
 
 .btn-outline:hover {
-    background: white;
-    color: var(--blue);
+    background:white;
+    color:var(--blue);
 }
 
-/* INFORMATION STRIP */
+/* INFO STRIP */
 
 .info-strip {
-    background: white;
-    box-shadow: var(--shadow);
-    position: relative;
-    z-index: 3;
+    position:relative;
+    z-index:2;
+    background:white;
+    box-shadow:var(--shadow);
 }
 
 .info-grid {
-    display: grid;
-    grid-template-columns: repeat(3,1fr);
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
 }
 
 .info-item {
-    padding: 27px 22px;
-    display: flex;
-    align-items: center;
-    gap: 15px;
-    border-right: 1px solid var(--border);
+    padding:26px 22px;
+    display:flex;
+    align-items:center;
+    gap:14px;
+    border-right:1px solid var(--border);
 }
 
 .info-item:last-child {
-    border: none;
+    border:none;
 }
 
 .info-icon {
-    width: 46px;
-    height: 46px;
-    border-radius: 8px;
-    background: var(--turquoise-light);
-    color: var(--blue);
-    display: grid;
-    place-items: center;
-    font-size: 23px;
+    width:46px;
+    height:46px;
+    display:grid;
+    place-items:center;
+    background:var(--blue-light);
+    color:var(--blue);
+    border-radius:9px;
+    font-size:22px;
 }
 
 .info-item strong {
-    display: block;
-    color: var(--blue);
-    font-size: 13px;
+    display:block;
+    font-size:13px;
+    color:var(--blue-dark);
 }
 
 .info-item small {
-    color: var(--muted);
-    font-size: 11px;
+    display:block;
+    color:var(--muted);
+    font-size:11px;
 }
 
 /* SECTIONS */
 
 section {
-    padding: 85px 0;
+    padding:85px 0;
 }
 
 .section-label {
-    color: #00A8B7;
-    font-size: 11px;
-    letter-spacing: 2.5px;
-    font-weight: bold;
-    text-transform: uppercase;
-    margin-bottom: 12px;
+    color:var(--turquoise);
+    font-size:11px;
+    font-weight:bold;
+    letter-spacing:2.5px;
+    text-transform:uppercase;
+    margin-bottom:12px;
 }
 
 .section-title {
-    color: var(--blue);
-    font-size: clamp(27px,4vw,39px);
-    line-height: 1.2;
-    margin-bottom: 18px;
+    color:var(--blue-dark);
+    font-size:clamp(27px,4vw,39px);
+    line-height:1.2;
+    margin-bottom:18px;
 }
 
 .section-description {
-    color: var(--muted);
-    max-width: 690px;
-    font-size: 14px;
+    max-width:760px;
+    color:var(--muted);
+    font-size:14px;
 }
 
 .center {
-    text-align: center;
+    text-align:center;
 }
 
 .center .section-description {
-    margin: auto;
+    margin-left:auto;
+    margin-right:auto;
 }
 
 /* ABOUT */
 
 .about-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    align-items: center;
-    gap: 55px;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    align-items:center;
+    gap:55px;
 }
 
 .about-text p {
-    font-size: 14px;
-    color: var(--muted);
-    margin-bottom: 16px;
+    font-size:14px;
+    color:var(--muted);
+    margin-bottom:16px;
 }
 
 .about-image {
-    min-height: 380px;
-    border-radius: 9px;
-    overflow: hidden;
-    position: relative;
-
+    min-height:380px;
+    border-radius:10px;
+    overflow:hidden;
+    position:relative;
     background:
-    linear-gradient(0deg,rgba(5,45,90,.2),transparent),
-    url("https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1000&q=85")
+    linear-gradient(0deg,rgba(5,39,81,.25),transparent),
+    url("https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1000&q=85")
     center/cover;
 }
 
 .about-image::after {
-    content: "DIGITAL CONNECTIVITY";
-    position: absolute;
-    bottom: 20px;
-    left: 20px;
-    padding: 12px 17px;
-    color: white;
-    background: var(--blue);
-    font-size: 11px;
-    font-weight: bold;
-    letter-spacing: 2px;
+    content:"TECHNOLOGY AND CONNECTIVITY";
+    position:absolute;
+    bottom:20px;
+    left:20px;
+    background:var(--turquoise);
+    color:var(--blue-dark);
+    font-size:10px;
+    font-weight:bold;
+    letter-spacing:1.5px;
+    padding:12px 16px;
 }
 
 /* TOPICS */
 
 .topics {
-    background: var(--background);
+    background:var(--background);
 }
 
 .cards-grid {
-    display: grid;
-    grid-template-columns: repeat(3,1fr);
-    gap: 22px;
-    margin-top: 42px;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:22px;
+    margin-top:42px;
 }
 
 .card {
-    background: white;
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    overflow: hidden;
-    transition: .25s;
+    background:white;
+    border:1px solid var(--border);
+    border-radius:9px;
+    overflow:hidden;
+    transition:.25s;
 }
 
 .card:hover {
-    transform: translateY(-5px);
-    box-shadow: var(--shadow);
+    transform:translateY(-5px);
+    box-shadow:var(--shadow);
 }
 
 .card-image {
-    height: 190px;
-    overflow: hidden;
-    background: var(--blue);
+    height:190px;
+    overflow:hidden;
+    background:var(--blue-light);
 }
 
 .card-image img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    display: block;
-    transition: .4s;
+    width:100%;
+    height:100%;
+    display:block;
+    object-fit:cover;
+    transition:.4s;
 }
 
 .card:hover .card-image img {
-    transform: scale(1.05);
+    transform:scale(1.05);
 }
 
 .card-content {
-    padding: 23px;
+    padding:23px;
 }
 
 .card-content h3 {
-    font-size: 17px;
-    color: var(--blue);
-    margin-bottom: 10px;
+    color:var(--blue-dark);
+    font-size:17px;
+    margin-bottom:10px;
 }
 
 .card-content p {
-    color: var(--muted);
-    font-size: 13px;
+    font-size:13px;
+    color:var(--muted);
 }
 
-/* TECHNOLOGY TOPICS */
+/* CONNECTIVITY */
+
+.connectivity-grid {
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:17px;
+    margin-top:38px;
+}
+
+.connectivity-item {
+    padding:25px 17px;
+    border:1px solid var(--border);
+    border-radius:8px;
+    text-align:center;
+    transition:.2s;
+}
+
+.connectivity-item:hover {
+    border-color:var(--turquoise);
+    background:var(--turquoise-light);
+}
+
+.connectivity-icon {
+    font-size:29px;
+    margin-bottom:12px;
+}
+
+.connectivity-item h3 {
+    color:var(--blue-dark);
+    font-size:14px;
+    margin-bottom:8px;
+}
+
+.connectivity-item p {
+    color:var(--muted);
+    font-size:11px;
+}
+
+/* TECHNOLOGY */
+
+.technology {
+    background:var(--blue-dark);
+    color:white;
+}
+
+.technology .section-title {
+    color:white;
+}
+
+.technology .section-description {
+    color:#C8D8E9;
+}
 
 .technology-grid {
-    display: grid;
-    grid-template-columns: repeat(4,1fr);
-    gap: 17px;
-    margin-top: 38px;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+    margin-top:38px;
 }
 
-.tech-card {
-    padding: 25px 17px;
-    border: 1px solid var(--border);
-    border-radius: 7px;
-    text-align: center;
-    transition: .2s;
+.tech-item {
+    padding:27px;
+    border:1px solid rgba(255,255,255,.17);
+    border-radius:8px;
+    background:rgba(255,255,255,.045);
 }
 
-.tech-card:hover {
-    border-color: var(--turquoise);
-    background: #F4FFFF;
+.tech-item span {
+    color:#41DCD1;
+    font-size:25px;
+    font-weight:bold;
 }
 
-.tech-icon {
-    font-size: 29px;
-    margin-bottom: 12px;
+.tech-item h3 {
+    margin:13px 0 8px;
+    font-size:16px;
 }
 
-.tech-card h3 {
-    font-size: 14px;
-    color: var(--blue);
-    margin-bottom: 7px;
+.tech-item p {
+    color:#C8D8E9;
+    font-size:13px;
 }
 
-.tech-card p {
-    font-size: 11px;
-    color: var(--muted);
+/* ARGENTINA */
+
+.argentina-box {
+    margin-top:35px;
+    padding:30px;
+    border-radius:8px;
+    background:var(--blue-light);
+    border-left:5px solid var(--turquoise);
 }
 
-/* DIGITAL SECTION */
-
-.digital {
-    background: var(--blue-dark);
-    color: white;
+.argentina-box h3 {
+    color:var(--blue-dark);
+    font-size:18px;
+    margin-bottom:10px;
 }
 
-.digital .section-title {
-    color: white;
+.argentina-box p {
+    color:var(--muted);
+    font-size:13px;
 }
 
-.digital .section-description {
-    color: #C9DFEF;
+/* FAQ */
+
+.faq {
+    background:var(--background);
 }
 
-.digital-grid {
-    display: grid;
-    grid-template-columns: repeat(3,1fr);
-    gap: 20px;
-    margin-top: 38px;
+.faq-list {
+    max-width:850px;
+    margin:35px auto 0;
 }
 
-.digital-item {
-    padding: 26px;
-    border: 1px solid rgba(255,255,255,.17);
-    border-radius: 7px;
-    background: rgba(255,255,255,.045);
+.faq-list details {
+    background:white;
+    border:1px solid var(--border);
+    border-radius:7px;
+    padding:17px 20px;
+    margin-bottom:12px;
 }
 
-.digital-item span {
-    color: #42DCE1;
-    font-size: 25px;
+.faq-list summary {
+    color:var(--blue-dark);
+    font-size:14px;
+    font-weight:bold;
+    cursor:pointer;
 }
 
-.digital-item h3 {
-    margin: 13px 0 8px;
-    font-size: 16px;
-}
-
-.digital-item p {
-    color: #C5D9E9;
-    font-size: 13px;
-}
-
-/* INFORMATION */
-
-.information-box {
-    background: var(--background);
-    border-left: 4px solid var(--turquoise);
-    padding: 28px;
-    border-radius: 5px;
-    margin-top: 35px;
-}
-
-.information-box h3 {
-    color: var(--blue);
-    font-size: 17px;
-    margin-bottom: 10px;
-}
-
-.information-box p {
-    color: var(--muted);
-    font-size: 13px;
+.faq-list details p {
+    color:var(--muted);
+    font-size:13px;
+    margin-top:13px;
 }
 
 /* CONTACT */
 
 .contact {
-    background: var(--background);
+    background:white;
 }
 
 .contact-panel {
-    max-width: 780px;
-    margin: 35px auto 0;
-    padding: 35px;
-    background: white;
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    text-align: center;
+    max-width:780px;
+    margin:35px auto 0;
+    padding:35px;
+    background:var(--background);
+    border:1px solid var(--border);
+    border-radius:9px;
+    text-align:center;
 }
 
 .contact-panel h3 {
-    color: var(--blue);
-    font-size: 22px;
-    margin-bottom: 12px;
+    color:var(--blue-dark);
+    font-size:22px;
+    margin-bottom:12px;
 }
 
 .contact-panel p {
-    color: var(--muted);
-    font-size: 14px;
+    color:var(--muted);
+    font-size:13px;
 }
 
-/* POLICIES */
+.contact-data {
+    margin-top:18px;
+    padding:20px;
+    background:white;
+    border:1px solid var(--border);
+    border-radius:8px;
+}
+
+.contact-data p {
+    margin:8px 0;
+}
+
+.contact-email {
+    display:inline-block;
+    margin-top:5px;
+    color:var(--blue);
+    font-size:15px;
+    font-weight:bold;
+    overflow-wrap:anywhere;
+}
+
+.contact-email:hover {
+    text-decoration:underline;
+}
+
+/* LEGAL */
 
 .legal {
-    padding: 65px 0;
+    background:white;
+    padding:65px 0;
 }
 
-.legal details {
-    border-bottom: 1px solid var(--border);
-    padding: 17px 0;
+.legal-list {
+    margin-top:30px;
 }
 
-.legal summary {
-    cursor: pointer;
-    color: var(--blue);
-    font-weight: bold;
-    font-size: 14px;
+.legal-list details {
+    border-bottom:1px solid var(--border);
+    padding:17px 0;
 }
 
-.legal details p,
-.legal details ul {
-    color: var(--muted);
-    font-size: 13px;
-    margin-top: 13px;
+.legal-list summary {
+    color:var(--blue-dark);
+    font-size:14px;
+    font-weight:bold;
+    cursor:pointer;
 }
 
-.legal details ul {
-    padding-left: 22px;
+.legal-list details p,
+.legal-list details ul {
+    color:var(--muted);
+    font-size:13px;
+    margin-top:12px;
+}
+
+.legal-list details ul {
+    padding-left:22px;
 }
 
 /* FOOTER */
 
 footer {
-    background: #06366C;
-    color: white;
-    padding: 48px 0 20px;
+    background:#062B52;
+    color:white;
+    padding:48px 0 20px;
 }
 
 .footer-grid {
-    display: grid;
-    grid-template-columns: 1.4fr 1fr 1fr;
-    gap: 40px;
-    padding-bottom: 35px;
+    display:grid;
+    grid-template-columns:1.4fr 1fr 1fr;
+    gap:40px;
+    padding-bottom:35px;
 }
 
 .footer-logo {
-    font-size: 20px;
-    font-weight: 900;
+    font-size:20px;
+    font-weight:900;
 }
 
 .footer-logo span {
-    color: #39D8DC;
+    color:#40DED3;
 }
 
 .footer-description {
-    color: #B8D2E5;
-    font-size: 12px;
-    max-width: 340px;
-    margin-top: 14px;
+    max-width:370px;
+    margin-top:14px;
+    color:#BDD0E4;
+    font-size:12px;
 }
 
 .footer-column h3 {
-    font-size: 14px;
-    margin-bottom: 15px;
+    font-size:14px;
+    margin-bottom:15px;
 }
 
 .footer-column a {
-    display: block;
-    color: #B8D2E5;
-    font-size: 12px;
-    margin: 9px 0;
+    display:block;
+    color:#BDD0E4;
+    font-size:12px;
+    margin:9px 0;
 }
 
 .footer-column a:hover {
-    color: white;
+    color:#40DED3;
 }
 
 .footer-bottom {
-    border-top: 1px solid rgba(255,255,255,.15);
-    padding-top: 19px;
-    display: flex;
-    justify-content: space-between;
-    gap: 15px;
-    flex-wrap: wrap;
-    color: #A9C4D9;
-    font-size: 11px;
+    border-top:1px solid rgba(255,255,255,.15);
+    padding-top:19px;
+    display:flex;
+    justify-content:space-between;
+    gap:15px;
+    flex-wrap:wrap;
+    color:#AFC4DA;
+    font-size:11px;
 }
 
-/* RESPONSIVE */
+/* MOBILE */
 
-@media(max-width:900px) {
+@media(max-width:950px) {
     .nav-links {
-        gap: 12px;
+        gap:13px;
     }
 
     .nav-links a {
-        font-size: 11px;
+        font-size:11px;
     }
 
-    .technology-grid {
-        grid-template-columns: repeat(2,1fr);
+    .connectivity-grid {
+        grid-template-columns:repeat(2,1fr);
     }
 }
 
-@media(max-width:700px) {
+@media(max-width:720px) {
 
     .topbar-content {
-        justify-content: center;
-        text-align: center;
+        justify-content:center;
+        text-align:center;
     }
 
     .topbar-content span:last-child {
-        display: none;
+        display:none;
     }
 
     .navbar {
-        min-height: 68px;
+        min-height:70px;
     }
 
     .menu-toggle {
-        display: block;
+        display:block;
     }
 
     .nav-links {
-        position: absolute;
-        top: 68px;
-        left: 0;
-        width: 100%;
-        background: white;
-        padding: 12px 5% 22px;
-        display: none;
-        flex-direction: column;
-        align-items: stretch;
-        gap: 0;
-        box-shadow: 0 10px 20px rgba(0,0,0,.08);
+        position:absolute;
+        top:70px;
+        left:0;
+        width:100%;
+        padding:10px 5% 20px;
+        background:white;
+        display:none;
+        flex-direction:column;
+        align-items:stretch;
+        gap:0;
+        box-shadow:0 10px 20px rgba(0,0,0,.08);
     }
 
     .nav-links.active {
-        display: flex;
+        display:flex;
     }
 
     .nav-links li {
-        border-bottom: 1px solid var(--border);
+        border-bottom:1px solid var(--border);
     }
 
     .nav-links a {
-        display: block;
-        padding: 13px 5px;
-        font-size: 13px;
-    }
-
-    .language {
-        margin-right: 4px;
+        display:block;
+        padding:13px 5px;
+        font-size:13px;
     }
 
     .hero {
-        min-height: 490px;
-        background-position: 60% center;
+        min-height:490px;
+        background-position:60% center;
     }
 
     .hero-content {
-        padding: 75px 0;
+        padding:70px 0;
     }
 
     .hero h1 {
-        font-size: 41px;
+        font-size:41px;
     }
 
     .hero-description {
-        font-size: 14px;
+        font-size:14px;
     }
 
     .info-grid {
-        grid-template-columns: 1fr;
+        grid-template-columns:1fr;
     }
 
     .info-item {
-        padding: 17px 10px;
-        border-right: none;
-        border-bottom: 1px solid var(--border);
+        padding:17px 10px;
+        border-right:none;
+        border-bottom:1px solid var(--border);
     }
 
     section {
-        padding: 62px 0;
+        padding:62px 0;
     }
 
     .about-grid {
-        grid-template-columns: 1fr;
+        grid-template-columns:1fr;
+        gap:28px;
     }
 
     .about-image {
-        min-height: 280px;
+        min-height:280px;
     }
 
     .cards-grid {
-        grid-template-columns: 1fr;
+        grid-template-columns:1fr;
     }
 
     .card-image {
-        height: 210px;
-    }
-
-    .digital-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .footer-grid {
-        grid-template-columns: 1fr;
-        gap: 27px;
-    }
-
-    .contact-panel {
-        padding: 25px 18px;
-    }
-}
-
-@media(max-width:400px) {
-    .logo-name {
-        font-size: 14px;
-    }
-
-    .logo-symbol {
-        width: 39px;
-        height: 39px;
-    }
-
-    .language {
-        font-size: 10px;
-        padding: 8px;
-    }
-
-    .hero h1 {
-        font-size: 35px;
+        height:210px;
     }
 
     .technology-grid {
-        gap: 10px;
+        grid-template-columns:1fr;
+    }
+
+    .footer-grid {
+        grid-template-columns:1fr;
+        gap:27px;
+    }
+
+    .contact-panel {
+        padding:25px 18px;
+    }
+}
+
+@media(max-width:420px) {
+
+    .logo-name {
+        font-size:12px;
+    }
+
+    .logo-icon {
+        width:39px;
+        height:39px;
+    }
+
+    .hero h1 {
+        font-size:35px;
+    }
+
+    .language {
+        font-size:10px;
+        padding:8px;
+    }
+
+    .connectivity-grid {
+        gap:10px;
+    }
+
+    .connectivity-item {
+        padding:20px 10px;
     }
 }
 </style>
@@ -835,8 +929,8 @@ footer {
 
 <div class="topbar">
     <div class="container topbar-content">
-        <span>Argentina · Internet, technology and digital connectivity</span>
-        <span>Independent informational website</span>
+        <span>Argentina | Information about the internet and digital technology</span>
+        <span>Independent information portal</span>
     </div>
 </div>
 
@@ -845,8 +939,9 @@ footer {
 <header>
     <div class="container navbar">
 
-        <a href="#inicio" class="logo">
-            <div class="logo-symbol">A</div>
+        <a href="#home" class="logo" aria-label="Go to homepage">
+
+            <div class="logo-icon">A</div>
 
             <div>
                 <div class="logo-name">
@@ -855,30 +950,28 @@ footer {
                 </div>
 
                 <span class="logo-subtitle">
-                    TECHNOLOGY AND CONNECTIVITY
+                    INDEPENDENT INFORMATION PORTAL
                 </span>
             </div>
+
         </a>
 
-        <button
-            class="menu-toggle"
-            id="menuToggle"
-            aria-label="Open menu"
-            aria-expanded="false"
-            aria-controls="navLinks">
-            ☰
-        </button>
+        <button class="menu-toggle"
+        id="menuToggle"
+        aria-label="Open menu"
+        aria-expanded="false"
+        aria-controls="navLinks">☰</button>
 
         <ul class="nav-links" id="navLinks">
-            <li><a href="#inicio">Home</a></li>
-            <li><a href="#nosotros">About</a></li>
-            <li><a href="#temas">Topics</a></li>
-            <li><a href="#tecnologia">Technology</a></li>
-            <li><a href="#informacion">Information</a></li>
-            <li><a href="#contacto">Contact</a></li>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#topics">Internet</a></li>
+            <li><a href="#connectivity">Connectivity</a></li>
+            <li><a href="#technology">Technology</a></li>
+            <li><a href="#contact">Contact</a></li>
         </ul>
 
-        <a href="index.html?lang=es" class="language">
+        <a href="index.html" class="language">
             ESPAÑOL ↗
         </a>
 
@@ -889,34 +982,41 @@ footer {
 
 <!-- HERO -->
 
-<section class="hero" id="inicio">
+<section class="hero" id="home">
+
     <div class="container">
 
         <div class="hero-content">
 
             <div class="eyebrow">
-                Technology · Information · Connectivity
+                Knowledge · Connectivity · Technology
             </div>
 
             <h1>
-                Discover the world of
-                <span>digital connectivity</span>
+                Information to understand the world of
+                <span>digital technology</span>
             </h1>
 
             <p class="hero-description">
-                An informational resource dedicated to internet
-                technology, digital communication, connectivity
-                and the evolution of online services in Argentina.
+                An educational portal featuring general information
+                about the internet, connectivity, networks,
+                technological infrastructure and the evolution
+                of communications in Argentina.
             </p>
+
+            <div class="hero-notice">
+                Independent information website. We do not sell
+                internet plans or provide telecommunications services.
+            </div>
 
             <div class="hero-buttons">
 
-                <a href="#temas" class="btn btn-primary">
-                    Explore topics
+                <a href="#topics" class="btn btn-primary">
+                    Explore content
                 </a>
 
-                <a href="#nosotros" class="btn btn-outline">
-                    About this website
+                <a href="#about" class="btn btn-outline">
+                    About this portal
                 </a>
 
             </div>
@@ -924,107 +1024,120 @@ footer {
         </div>
 
     </div>
+
 </section>
 
 <!-- INFORMATION STRIP -->
 
 <div class="info-strip">
-    <div class="container info-grid">
 
-        <div class="info-item">
-            <div class="info-icon">◎</div>
-            <div>
-                <strong>Internet technology</strong>
-                <small>Digital connectivity information</small>
-            </div>
-        </div>
+    <div class="container info-grid">
 
         <div class="info-item">
             <div class="info-icon">⌘</div>
             <div>
-                <strong>Digital communication</strong>
-                <small>Networks and communication systems</small>
+                <strong>Internet</strong>
+                <small>Concepts and how it works</small>
+            </div>
+        </div>
+
+        <div class="info-item">
+            <div class="info-icon">◎</div>
+            <div>
+                <strong>Connectivity</strong>
+                <small>Networks and communications</small>
             </div>
         </div>
 
         <div class="info-item">
             <div class="info-icon">▦</div>
             <div>
-                <strong>Online technology</strong>
-                <small>Knowledge and digital resources</small>
+                <strong>Technology</strong>
+                <small>Digital infrastructure</small>
             </div>
         </div>
 
     </div>
+
 </div>
 
 <!-- ABOUT -->
 
-<section id="nosotros">
+<section id="about">
+
     <div class="container about-grid">
 
         <div class="about-text">
 
             <div class="section-label">
-                About this website
+                About our portal
             </div>
 
             <h2 class="section-title">
-                Information about internet and digital technology
+                Information about the internet and communications
             </h2>
 
             <p>
                 Argentina en Línea Internet Super is an independent
-                informational website focused on internet technology,
-                connectivity and digital communication.
+                information and educational portal. Its subject
+                areas include the internet, connectivity, network
+                infrastructure and digital technologies.
             </p>
 
             <p>
-                The website provides general educational content
-                about networks, broadband technologies, wireless
-                communication and the development of digital services.
+                Our content is designed to explain concepts,
+                describe technologies and help visitors understand
+                the systems that enable communication and
+                information exchange.
             </p>
 
             <p>
-                Its purpose is to make technology-related information
-                accessible and easier to understand for visitors
-                interested in the digital world.
+                The purpose of this website is to provide access
+                to clear and organized information that helps
+                explain how the digital environment works.
             </p>
 
-            <a href="#informacion" class="btn btn-primary">
-                Learn more
+            <p>
+                This website is not an internet service provider.
+                It does not sell connectivity plans, install
+                networks or represent telecommunications companies.
+            </p>
+
+            <a href="#technology" class="btn btn-primary">
+                Discover technology
             </a>
 
         </div>
 
-        <div
-            class="about-image"
-            role="img"
-            aria-label="Illustration of digital connectivity">
+        <div class="about-image"
+        role="img"
+        aria-label="Illustrative image of technology and digital work">
         </div>
 
     </div>
+
 </section>
 
-<!-- TOPICS -->
+<!-- MAIN TOPICS -->
 
-<section class="topics" id="temas">
+<section class="topics" id="topics">
 
     <div class="container">
 
         <div class="center">
 
             <div class="section-label">
-                Informational topics
+                Areas of knowledge
             </div>
 
             <h2 class="section-title">
-                Explore the world of connectivity
+                Fundamental concepts of the internet
             </h2>
 
             <p class="section-description">
-                Learn about different technologies and concepts
-                related to internet access and digital communication.
+                Learn about the components and principles
+                involved in the operation of networks and
+                everyday digital services.
             </p>
 
         </div>
@@ -1035,19 +1148,23 @@ footer {
 
                 <div class="card-image">
                     <img
-                        src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=850&q=80"
-                        alt="Internet network infrastructure"
-                        loading="lazy">
+                    src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=850&q=80"
+                    alt="Electronic components and digital technology"
+                    loading="lazy">
                 </div>
 
                 <div class="card-content">
-                    <h3>Internet infrastructure</h3>
+
+                    <h3>Internet fundamentals</h3>
 
                     <p>
-                        General information about the infrastructure,
-                        equipment and systems that make internet
-                        connectivity possible.
+                        The internet is a global network of
+                        interconnected networks. Its operation
+                        depends on protocols, communication
+                        equipment, addressing systems and servers
+                        that enable information exchange.
                     </p>
+
                 </div>
 
             </article>
@@ -1056,42 +1173,152 @@ footer {
 
                 <div class="card-image">
                     <img
-                        src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=850&q=80"
-                        alt="Digital communication and technology"
-                        loading="lazy">
+                    src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=850&q=80"
+                    alt="Server infrastructure"
+                    loading="lazy">
                 </div>
 
                 <div class="card-content">
+
+                    <h3>Digital infrastructure</h3>
+
+                    <p>
+                        Data centers bring together equipment,
+                        storage systems, networks, power systems
+                        and cooling mechanisms that support
+                        information storage and processing.
+                    </p>
+
+                </div>
+
+            </article>
+
+            <article class="card">
+
+                <div class="card-image">
+                    <img
+                    src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=850&q=80"
+                    alt="Person using digital technology"
+                    loading="lazy">
+                </div>
+
+                <div class="card-content">
+
                     <h3>Digital communication</h3>
 
                     <p>
-                        Explore communication technologies,
-                        digital platforms and the exchange
-                        of information online.
+                        Digital communication tools allow people
+                        to exchange messages, documents and
+                        content through connected platforms
+                        and networks.
                     </p>
+
                 </div>
 
             </article>
 
-            <article class="card">
+        </div>
 
-                <div class="card-image">
-                    <img
-                        src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=850&q=80"
-                        alt="Wireless digital technology"
-                        loading="lazy">
-                </div>
+    </div>
 
-                <div class="card-content">
-                    <h3>Wireless connectivity</h3>
+</section>
 
-                    <p>
-                        Learn about wireless networks,
-                        Wi-Fi technology and the principles
-                        of modern digital communication.
-                    </p>
-                </div>
+<!-- CONNECTIVITY -->
 
+<section id="connectivity">
+
+    <div class="container">
+
+        <div class="center">
+
+            <div class="section-label">
+                Networks and communications
+            </div>
+
+            <h2 class="section-title">
+                Connectivity technologies
+            </h2>
+
+            <p class="section-description">
+                An introduction to transmission media,
+                protocols and systems that connect
+                devices and networks.
+            </p>
+
+        </div>
+
+        <div class="connectivity-grid">
+
+            <article class="connectivity-item">
+                <div class="connectivity-icon">⌁</div>
+                <h3>Fiber optics</h3>
+                <p>
+                    Information transmission through light
+                    signals traveling along optical fibers.
+                </p>
+            </article>
+
+            <article class="connectivity-item">
+                <div class="connectivity-icon">◉</div>
+                <h3>Wireless networks</h3>
+                <p>
+                    Technologies that transmit data without
+                    requiring a direct physical connection.
+                </p>
+            </article>
+
+            <article class="connectivity-item">
+                <div class="connectivity-icon">⌘</div>
+                <h3>Mobile networks</h3>
+                <p>
+                    Communication systems that connect
+                    mobile devices through cellular infrastructure.
+                </p>
+            </article>
+
+            <article class="connectivity-item">
+                <div class="connectivity-icon">▤</div>
+                <h3>Local networks</h3>
+                <p>
+                    Connections between devices within
+                    a specific physical space or environment.
+                </p>
+            </article>
+
+            <article class="connectivity-item">
+                <div class="connectivity-icon">◎</div>
+                <h3>IP addresses</h3>
+                <p>
+                    Identifiers used for communication
+                    between devices on IP networks.
+                </p>
+            </article>
+
+            <article class="connectivity-item">
+                <div class="connectivity-icon">◈</div>
+                <h3>Servers</h3>
+                <p>
+                    Systems that provide data, resources
+                    or functionality to other devices.
+                </p>
+            </article>
+
+            <article class="connectivity-item">
+                <div class="connectivity-icon">▧</div>
+                <h3>Digital security</h3>
+                <p>
+                    Measures and best practices for
+                    protecting systems, devices and data.
+                </p>
+            </article>
+
+            <article class="connectivity-item">
+                <div class="connectivity-icon">⌗</div>
+                <h3>Network protocols</h3>
+                <p>
+                    Rules and standards that organize
+                    the exchange of information.
+                </p>
             </article>
 
         </div>
@@ -1102,201 +1329,211 @@ footer {
 
 <!-- TECHNOLOGY -->
 
-<section id="tecnologia">
+<section class="technology" id="technology">
+
+    <div class="container">
+
+        <div class="section-label">
+            Digital transformation
+        </div>
+
+        <h2 class="section-title">
+            Technology and innovation
+        </h2>
+
+        <p class="section-description">
+            Different technologies are involved in the storage,
+            processing, protection and transmission of information.
+        </p>
+
+        <div class="technology-grid">
+
+            <article class="tech-item">
+                <span>01</span>
+
+                <h3>Cloud computing</h3>
+
+                <p>
+                    It enables the use of computing resources,
+                    storage and processing capacity through
+                    connected infrastructure.
+                </p>
+            </article>
+
+            <article class="tech-item">
+                <span>02</span>
+
+                <h3>Internet of Things</h3>
+
+                <p>
+                    It describes physical devices equipped
+                    with sensors and connectivity to collect
+                    and exchange information.
+                </p>
+            </article>
+
+            <article class="tech-item">
+                <span>03</span>
+
+                <h3>Information security</h3>
+
+                <p>
+                    It includes principles and tools designed
+                    to protect information, systems and devices
+                    against digital risks.
+                </p>
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ARGENTINA -->
+
+<section id="argentina">
+
+    <div class="container">
+
+        <div class="section-label">
+            Technology context
+        </div>
+
+        <h2 class="section-title">
+            Internet and connectivity in Argentina
+        </h2>
+
+        <p class="section-description">
+            Internet access depends on different technologies,
+            infrastructure and geographical conditions.
+            Understanding these components helps explain
+            Argentina's digital environment.
+        </p>
+
+        <div class="argentina-box">
+
+            <h3>Infrastructure and access</h3>
+
+            <p>
+                Argentina's connectivity ecosystem includes
+                fiber-optic networks, mobile infrastructure,
+                wireless links, data centers and interconnection
+                systems. The availability and characteristics
+                of each technology may vary depending on the
+                region and existing infrastructure.
+                This portal provides general information about
+                these topics and does not provide provider
+                coverage information, availability checks
+                or service quotations.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FAQ -->
+
+<section class="faq" id="faq">
 
     <div class="container">
 
         <div class="center">
 
             <div class="section-label">
-                Digital technology
+                Information center
             </div>
 
             <h2 class="section-title">
-                Key areas of internet technology
+                Frequently asked questions about the internet
             </h2>
 
             <p class="section-description">
-                Explore some of the main concepts used
-                in modern connectivity and communication systems.
+                Educational answers to general questions
+                about networks and digital technology.
             </p>
 
         </div>
 
-        <div class="technology-grid">
+        <div class="faq-list">
 
-            <article class="tech-card">
-                <div class="tech-icon">◎</div>
-                <h3>Broadband</h3>
-                <p>
-                    General concepts about high-speed
-                    internet connections.
-                </p>
-            </article>
-
-            <article class="tech-card">
-                <div class="tech-icon">◉</div>
-                <h3>Fiber optics</h3>
-                <p>
-                    Information about optical fiber
-                    and data transmission.
-                </p>
-            </article>
-
-            <article class="tech-card">
-                <div class="tech-icon">⌁</div>
-                <h3>Wi-Fi networks</h3>
-                <p>
-                    Learn about wireless networks
-                    and local connectivity.
-                </p>
-            </article>
-
-            <article class="tech-card">
-                <div class="tech-icon">▦</div>
-                <h3>Digital systems</h3>
-                <p>
-                    Technology concepts related
-                    to online platforms and systems.
-                </p>
-            </article>
-
-            <article class="tech-card">
-                <div class="tech-icon">⇄</div>
-                <h3>Data transmission</h3>
-                <p>
-                    General information about how
-                    digital information travels.
-                </p>
-            </article>
-
-            <article class="tech-card">
-                <div class="tech-icon">⌘</div>
-                <h3>Network infrastructure</h3>
-                <p>
-                    An introduction to the systems
-                    behind digital connectivity.
-                </p>
-            </article>
-
-            <article class="tech-card">
-                <div class="tech-icon">◇</div>
-                <h3>Cybersecurity</h3>
-                <p>
-                    Basic information about online
-                    security and digital protection.
-                </p>
-            </article>
-
-            <article class="tech-card">
-                <div class="tech-icon">◌</div>
-                <h3>Cloud technology</h3>
-                <p>
-                    Learn about cloud computing
-                    and online data resources.
-                </p>
-            </article>
-
-        </div>
-
-    </div>
-
-</section>
-
-<!-- DIGITAL INFORMATION -->
-
-<section class="digital">
-
-    <div class="container">
-
-        <div class="section-label">
-            Understanding digital technology
-        </div>
-
-        <h2 class="section-title">
-            The evolution of digital connectivity
-        </h2>
-
-        <p class="section-description">
-            Digital technology continues to transform
-            the way people communicate, access information
-            and interact with online resources.
-        </p>
-
-        <div class="digital-grid">
-
-            <article class="digital-item">
-                <span>01</span>
-
-                <h3>Internet development</h3>
+            <details>
+                <summary>What is the internet?</summary>
 
                 <p>
-                    General information about the evolution
-                    of the internet and its technological foundations.
+                    The internet is a worldwide network of
+                    interconnected networks that allows
+                    information exchange and access to digital
+                    resources through communication protocols.
                 </p>
-            </article>
+            </details>
 
-            <article class="digital-item">
-                <span>02</span>
-
-                <h3>Modern communication</h3>
+            <details>
+                <summary>What is fiber optics?</summary>
 
                 <p>
-                    Explore how communication networks
-                    support digital interaction.
+                    It is a transmission medium that uses
+                    glass or plastic fibers to carry information
+                    through light signals.
                 </p>
-            </article>
+            </details>
 
-            <article class="digital-item">
-                <span>03</span>
-
-                <h3>Digital transformation</h3>
+            <details>
+                <summary>What is the difference between Wi-Fi and the internet?</summary>
 
                 <p>
-                    Learn about the role of technology
-                    in everyday activities and organizations.
+                    Wi-Fi is a wireless technology that connects
+                    devices to a local network. The internet
+                    is the global network that a local network
+                    may provide access to.
                 </p>
-            </article>
+            </details>
 
-        </div>
+            <details>
+                <summary>What is an IP address?</summary>
 
-    </div>
+                <p>
+                    It is an identifier used to identify
+                    devices or interfaces within networks
+                    that use the Internet Protocol.
+                </p>
+            </details>
 
-</section>
+            <details>
+                <summary>What is the purpose of a server?</summary>
 
-<!-- GENERAL INFORMATION -->
+                <p>
+                    A server is a computer system that provides
+                    information, resources or functionality
+                    to other devices over a network.
+                </p>
+            </details>
 
-<section id="informacion">
+            <details>
+                <summary>Does this portal sell internet services?</summary>
 
-    <div class="container">
+                <p>
+                    No. This website is exclusively intended
+                    for informational and educational purposes.
+                    It does not sell internet plans, accept
+                    service subscription requests or provide
+                    telecommunications services.
+                </p>
+            </details>
 
-        <div class="section-label">
-            General information
-        </div>
+            <details>
+                <summary>Is this portal owned by an internet provider?</summary>
 
-        <h2 class="section-title">
-            An independent digital information resource
-        </h2>
-
-        <p class="section-description">
-            This website is dedicated to sharing general
-            information about internet technology,
-            telecommunications and digital connectivity.
-        </p>
-
-        <div class="information-box">
-
-            <h3>Purpose of this website</h3>
-
-            <p>
-                Argentina en Línea Internet Super is an informational
-                and educational resource. Its content is intended
-                to explain general concepts related to internet
-                infrastructure, communication networks and digital
-                technologies. The website does not operate as an
-                internet service provider, telecommunications operator
-                or online service marketplace.
-            </p>
+                <p>
+                    This portal is presented as an independent
+                    information website. Publishing content
+                    about technologies and networks does not
+                    imply representation or affiliation with
+                    internet operators or service providers.
+                </p>
+            </details>
 
         </div>
 
@@ -1306,23 +1543,23 @@ footer {
 
 <!-- CONTACT -->
 
-<section class="contact" id="contacto">
+<section class="contact" id="contact">
 
     <div class="container">
 
         <div class="center">
 
             <div class="section-label">
-                Contact information
+                Communication
             </div>
 
             <h2 class="section-title">
-                About communication with this website
+                Contact and portal information
             </h2>
 
             <p class="section-description">
-                Information about the purpose and operation
-                of this independent website.
+                A communication channel for questions
+                about the website's content and operation.
             </p>
 
         </div>
@@ -1332,15 +1569,33 @@ footer {
             <h3>Argentina en Línea Internet Super</h3>
 
             <p>
-                This website is an informational resource.
-                It does not currently provide an online
-                registration or service-request system.
+                Independent information portal about the internet,
+                connectivity, digital infrastructure and technology.
             </p>
 
-            <p style="margin-top:15px;font-size:12px">
-                No physical address, telephone number
-                or contact details are published unless
-                they are officially established and verified.
+            <div class="contact-data">
+
+                <p>
+                    <strong>Legal Representative:</strong><br>
+                    DAVID ADAN NUÑEZ
+                </p>
+
+                <p>
+                    <strong>Email Address:</strong>
+                </p>
+
+                <a class="contact-email"
+                   href="mailto:tl438402@gmail.com">
+                    tl438402@gmail.com
+                </a>
+
+            </div>
+
+            <p style="margin-top:18px">
+                This communication channel is intended for
+                informational and editorial inquiries related
+                to the portal. The website does not sell
+                internet plans or provide telecommunications services.
             </p>
 
         </div>
@@ -1351,165 +1606,208 @@ footer {
 
 <!-- POLICIES -->
 
-<section class="legal" id="politicas">
+<section class="legal" id="policies">
 
     <div class="container">
 
         <div class="section-label">
-            Transparency and legal information
+            Transparency and conditions
         </div>
 
         <h2 class="section-title">
-            Policies and website conditions
+            Website policies and conditions
         </h2>
 
         <p class="section-description">
-            Information about privacy, cookies,
-            website usage and transparency.
+            Information about the purpose of this portal,
+            browsing and data processing.
         </p>
 
-        <details>
-            <summary>Privacy policy</summary>
+        <div class="legal-list">
 
-            <p>
-                Argentina en Línea Internet Super respects
-                the privacy of visitors and aims to provide
-                transparent information about its website.
-            </p>
+            <details open>
+                <summary>Website identity and purpose</summary>
 
-            <p>
-                This version of the website does not include
-                user registration, account creation,
-                payment forms or its own personal-data
-                collection forms.
-            </p>
+                <p>
+                    Argentina en Línea Internet Super is an
+                    independent information and educational
+                    portal. Its subject areas include the internet,
+                    connectivity, networks, digital infrastructure
+                    and technology.
+                </p>
 
-            <p>
-                If third-party services are introduced,
-                such as analytics, advertising or geolocation,
-                the relevant data processing practices,
-                purposes, providers and applicable rights
-                must be disclosed in this policy.
-            </p>
+                <p>
+                    The person responsible for the portal is
+                    DAVID ADAN NUÑEZ, who is identified as its
+                    legal representative. Visitors may contact
+                    the website regarding its content through
+                    tl438402@gmail.com.
+                </p>
 
-            <p>
-                Visitors should review the privacy policies
-                of external services when interacting
-                with third-party resources.
-            </p>
+                <p>
+                    The portal is not an internet service provider,
+                    does not sell plans, does not provide
+                    telecommunications services and does not
+                    act as a representative of operators or companies.
+                </p>
 
-        </details>
+                <p>
+                    Third-party brands, names and technologies
+                    that may be mentioned are used for descriptive
+                    or educational purposes. Their mention does
+                    not imply sponsorship, representation or affiliation.
+                </p>
+            </details>
 
-        <details>
-            <summary>Cookie policy</summary>
+            <details>
+                <summary>Privacy Policy</summary>
 
-            <p>
-                This website does not intentionally set
-                its own advertising or tracking cookies
-                in this version.
-            </p>
+                <p>
+                    This page describes the operation of the
+                    current version of the portal. This code
+                    does not include its own forms, user
+                    registration or personal accounts.
+                </p>
 
-            <p>
-                External resources, embedded content
-                or third-party services may use cookies
-                or similar technologies under their
-                own policies.
-            </p>
+                <p>
+                    The website hosting provider may process
+                    technical information necessary to deliver
+                    and protect the website, such as access logs,
+                    IP addresses, browser information, dates
+                    and requests. The scope and retention period
+                    depend on the hosting provider's configuration.
+                </p>
 
-            <p>
-                If analytics or advertising technologies
-                are implemented, this policy must be updated
-                and any legally required consent mechanisms
-                must be provided.
-            </p>
+                <p>
+                    Some images are loaded from external
+                    Unsplash servers. When these resources
+                    are requested, the browser may communicate
+                    with that provider and transmit technical
+                    connection information.
+                </p>
 
-        </details>
+                <p>
+                    This version of the code does not include
+                    its own analytics tools or advertising tags.
+                    If external services are added in the future,
+                    this policy must be updated to describe
+                    their operation and data processing.
+                </p>
 
-        <details>
-            <summary>Terms and conditions of use</summary>
+                <p>
+                    For privacy-related questions, please use
+                    the contact channel published on this page.
+                    Requests will be handled in accordance
+                    with applicable regulations.
+                </p>
+            </details>
 
-            <p>
-                The content published on this website
-                is provided for general informational
-                and educational purposes.
-            </p>
+            <details>
+                <summary>Cookies and storage policy</summary>
 
-            <p>
-                Visitors may consult the information
-                for personal and educational purposes.
-                They are responsible for evaluating
-                the relevance of information to their
-                individual circumstances.
-            </p>
+                <p>
+                    Cookies are files that certain websites
+                    or services may store in a browser to
+                    remember preferences, maintain sessions
+                    or enable specific features.
+                </p>
 
-            <p>
-                Unauthorized reproduction or distribution
-                of third-party protected content is not permitted.
-            </p>
+                <p>
+                    The code in this version does not use
+                    sessionStorage or localStorage to save
+                    language preferences. Language selection
+                    is handled through regular page links.
+                </p>
 
-        </details>
+                <p>
+                    Hosting services and external resources
+                    may use their own technical mechanisms.
+                    Their operation depends on the respective
+                    service providers.
+                </p>
 
-        <details>
-            <summary>Independent website disclosure</summary>
+                <p>
+                    If analytics, advertising or third-party
+                    cookies are introduced, the information
+                    about their purpose, duration and management
+                    must be updated before they are used.
+                </p>
+            </details>
 
-            <p>
-                Argentina en Línea Internet Super is an
-                independent informational website.
-            </p>
+            <details>
+                <summary>Terms and conditions of use</summary>
 
-            <p>
-                Unless expressly stated and verifiable,
-                this website is not affiliated with,
-                endorsed by or officially connected
-                to internet providers, telecommunications
-                companies, technology manufacturers
-                or government institutions.
-            </p>
+                <p>
+                    Content is provided for general
+                    informational and educational purposes.
+                    It does not constitute personalized
+                    technical advice, a commercial offer
+                    or a guarantee of service availability
+                    or performance.
+                </p>
 
-            <p>
-                References to brands, technologies
-                or products are for descriptive
-                and informational purposes only.
-            </p>
+                <p>
+                    Technology features may change over time.
+                    Visitors are encouraged to consult
+                    technical documentation and official
+                    sources to verify specific information.
+                </p>
 
-        </details>
+                <p>
+                    Visitors must respect the intellectual
+                    property rights associated with published
+                    materials and third-party resources.
+                </p>
+            </details>
 
-        <details>
-            <summary>Advertising and transparency</summary>
+            <details>
+                <summary>Independence and lack of affiliation</summary>
 
-            <p>
-                Any advertising displayed on this website
-                must be clearly distinguishable from
-                editorial and informational content.
-            </p>
+                <p>
+                    This portal is an independent information
+                    website. It does not claim to represent
+                    internet providers, telecommunications
+                    operators, manufacturers or technology companies.
+                </p>
 
-            <p>
-                Sponsored content, if introduced,
-                must be identified transparently.
-                Advertising must not be presented
-                as an official notice or independent
-                recommendation when it is paid content.
-            </p>
+                <p>
+                    Business names, trademarks and products
+                    may be mentioned solely to identify
+                    or explain concepts and technologies
+                    when relevant.
+                </p>
+            </details>
 
-        </details>
+            <details>
+                <summary>Content accuracy and updates</summary>
 
-        <details>
-            <summary>Accuracy of information</summary>
+                <p>
+                    We aim to present clear and understandable
+                    information. However, technical features,
+                    standards and connectivity conditions
+                    may change.
+                </p>
 
-            <p>
-                Technology changes over time.
-                Information published on this website
-                may be updated when necessary.
-            </p>
+                <p>
+                    Content should be understood as general
+                    information and not as guaranteed
+                    specifications for a particular provider
+                    or service.
+                </p>
+            </details>
 
-            <p>
-                Technical characteristics and service
-                conditions can vary according to
-                providers, technologies, locations
-                and equipment.
-            </p>
+            <details>
+                <summary>Accessibility and website operation</summary>
 
-        </details>
+                <p>
+                    The website is designed to support
+                    navigation on computers, tablets
+                    and mobile devices. We aim to maintain
+                    a clear structure and functional links.
+                </p>
+            </details>
+
+        </div>
 
     </div>
 
@@ -1533,9 +1831,10 @@ footer {
                 </div>
 
                 <p class="footer-description">
-                    An independent informational website
-                    about internet technology, connectivity,
-                    telecommunications and digital resources.
+                    Independent information and educational
+                    portal about the internet, connectivity,
+                    network infrastructure and digital technology.
+                    It does not sell telecommunications services.
                 </p>
 
             </div>
@@ -1544,23 +1843,24 @@ footer {
 
                 <h3>Navigation</h3>
 
-                <a href="#inicio">Home</a>
-                <a href="#nosotros">About</a>
-                <a href="#temas">Topics</a>
-                <a href="#tecnologia">Technology</a>
-                <a href="#informacion">Information</a>
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#topics">Internet</a>
+                <a href="#connectivity">Connectivity</a>
+                <a href="#technology">Technology</a>
+                <a href="#faq">Frequently asked questions</a>
 
             </div>
 
             <div class="footer-column">
 
-                <h3>Website information</h3>
+                <h3>Legal information</h3>
 
-                <a href="#politicas">Privacy policy</a>
-                <a href="#politicas">Cookie policy</a>
-                <a href="#politicas">Terms of use</a>
-                <a href="#politicas">Transparency</a>
-                <a href="index.html?lang=es">Spanish version</a>
+                <a href="#policies">Privacy</a>
+                <a href="#policies">Cookies</a>
+                <a href="#policies">Terms and conditions</a>
+                <a href="#contact">Contact</a>
+                <a href="index.html">Spanish version</a>
 
             </div>
 
@@ -1574,7 +1874,7 @@ footer {
             </span>
 
             <span>
-                Argentina · Digital technology and connectivity
+                Argentina · Independent information portal
             </span>
 
         </div>
@@ -1584,13 +1884,15 @@ footer {
 </footer>
 
 <script>
+// Automatic year
+document.getElementById("year").textContent =
+    new Date().getFullYear();
 
-// RESPONSIVE MENU
-
+// Responsive navigation menu
 const menuToggle = document.getElementById("menuToggle");
 const navLinks = document.getElementById("navLinks");
 
-menuToggle.addEventListener("click", () => {
+menuToggle.addEventListener("click", function () {
 
     const isOpen = navLinks.classList.toggle("active");
 
@@ -1604,52 +1906,24 @@ menuToggle.addEventListener("click", () => {
         isOpen ? "Close menu" : "Open menu"
     );
 
-    menuToggle.textContent = isOpen ? "✕" : "☰";
-
+    menuToggle.textContent = isOpen ? "×" : "☰";
 });
 
-// CLOSE MOBILE MENU WHEN A LINK IS CLICKED
+// Close menu after selecting a link
+navLinks.querySelectorAll("a").forEach(function(link) {
 
-document.querySelectorAll(".nav-links a").forEach(link => {
-
-    link.addEventListener("click", () => {
+    link.addEventListener("click", function() {
 
         navLinks.classList.remove("active");
 
-        menuToggle.setAttribute(
-            "aria-expanded",
-            "false"
-        );
-
-        menuToggle.setAttribute(
-            "aria-label",
-            "Open menu"
-        );
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.setAttribute("aria-label", "Open menu");
 
         menuToggle.textContent = "☰";
 
     });
 
 });
-
-// AUTOMATIC YEAR
-
-document.getElementById("year").textContent =
-    new Date().getFullYear();
-
-// SAVE MANUAL LANGUAGE PREFERENCE
-
-document.querySelector(".language").addEventListener("click", () => {
-
-    try {
-        sessionStorage.setItem(
-            "argentina_internet_language",
-            "es"
-        );
-    } catch (error) {}
-
-});
-
 </script>
 
 </body>

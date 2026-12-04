@@ -1,0 +1,1656 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Argentina en Línea Internet Super | Digital Connectivity</title>
+
+<meta name="description" content="Argentina en Línea Internet Super is an independent informational website about internet technology, digital connectivity, telecommunications and online services.">
+
+<meta name="robots" content="index, follow">
+<meta name="author" content="Argentina en Línea Internet Super">
+<meta name="theme-color" content="#0756A5">
+
+<style>
+:root {
+    --blue: #0756A5;
+    --blue-dark: #06366C;
+    --turquoise: #00B9C7;
+    --turquoise-light: #E5FAFB;
+    --white: #FFFFFF;
+    --background: #F4F8FC;
+    --text: #26384D;
+    --muted: #718096;
+    --border: #E1EAF2;
+    --red: #E63850;
+    --shadow: 0 10px 35px rgba(7,55,105,.09);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--white);
+    color: var(--text);
+    line-height: 1.65;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    font-family: inherit;
+}
+
+.container {
+    width: min(1160px, 92%);
+    margin: auto;
+}
+
+/* TOP BAR */
+
+.topbar {
+    background: var(--blue-dark);
+    color: white;
+    font-size: 12px;
+    padding: 8px 0;
+}
+
+.topbar-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+/* HEADER */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: white;
+    border-bottom: 1px solid var(--border);
+}
+
+.navbar {
+    min-height: 78px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    flex-shrink: 0;
+}
+
+.logo-symbol {
+    width: 46px;
+    height: 46px;
+    border-radius: 10px;
+    background: var(--blue);
+    border-bottom: 4px solid var(--turquoise);
+    color: white;
+    display: grid;
+    place-items: center;
+    font-size: 23px;
+    font-weight: 900;
+}
+
+.logo-name {
+    color: var(--blue);
+    font-size: 17px;
+    font-weight: 900;
+    line-height: 1.2;
+}
+
+.logo-name span {
+    color: var(--turquoise);
+}
+
+.logo-subtitle {
+    display: block;
+    font-size: 9px;
+    color: var(--muted);
+    letter-spacing: 1.5px;
+    margin-top: 4px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+.nav-links a {
+    font-size: 12px;
+    font-weight: bold;
+    color: var(--text);
+    transition: .2s;
+}
+
+.nav-links a:hover {
+    color: var(--turquoise);
+}
+
+.language {
+    padding: 9px 12px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    color: var(--blue);
+    font-size: 12px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.menu-toggle {
+    display: none;
+    width: 42px;
+    height: 42px;
+    background: var(--blue);
+    border: none;
+    border-radius: 6px;
+    color: white;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 550px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+
+    background:
+    linear-gradient(
+        90deg,
+        rgba(4,35,75,.96),
+        rgba(5,64,120,.86),
+        rgba(0,145,170,.35)
+    ),
+    url("https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1800&q=85")
+    center/cover no-repeat;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    width: 6px;
+    height: 100%;
+    background: var(--turquoise);
+    left: 0;
+    top: 0;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 720px;
+    padding: 90px 0;
+    color: white;
+}
+
+.eyebrow {
+    color: #62E4E9;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+    text-transform: uppercase;
+}
+
+.hero h1 {
+    font-size: clamp(37px,5.5vw,65px);
+    line-height: 1.08;
+    letter-spacing: -2px;
+    margin-bottom: 22px;
+}
+
+.hero h1 span {
+    color: #35D4D9;
+}
+
+.hero-description {
+    max-width: 600px;
+    color: #E1F1FC;
+    font-size: 15px;
+    margin-bottom: 30px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 13px;
+}
+
+.btn {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    padding: 13px 23px;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: bold;
+    transition: .2s;
+}
+
+.btn-primary {
+    background: var(--turquoise);
+    color: var(--blue-dark);
+}
+
+.btn-primary:hover {
+    background: white;
+    transform: translateY(-2px);
+}
+
+.btn-outline {
+    border: 1px solid rgba(255,255,255,.7);
+    color: white;
+}
+
+.btn-outline:hover {
+    background: white;
+    color: var(--blue);
+}
+
+/* INFORMATION STRIP */
+
+.info-strip {
+    background: white;
+    box-shadow: var(--shadow);
+    position: relative;
+    z-index: 3;
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+}
+
+.info-item {
+    padding: 27px 22px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    border-right: 1px solid var(--border);
+}
+
+.info-item:last-child {
+    border: none;
+}
+
+.info-icon {
+    width: 46px;
+    height: 46px;
+    border-radius: 8px;
+    background: var(--turquoise-light);
+    color: var(--blue);
+    display: grid;
+    place-items: center;
+    font-size: 23px;
+}
+
+.info-item strong {
+    display: block;
+    color: var(--blue);
+    font-size: 13px;
+}
+
+.info-item small {
+    color: var(--muted);
+    font-size: 11px;
+}
+
+/* SECTIONS */
+
+section {
+    padding: 85px 0;
+}
+
+.section-label {
+    color: #00A8B7;
+    font-size: 11px;
+    letter-spacing: 2.5px;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
+
+.section-title {
+    color: var(--blue);
+    font-size: clamp(27px,4vw,39px);
+    line-height: 1.2;
+    margin-bottom: 18px;
+}
+
+.section-description {
+    color: var(--muted);
+    max-width: 690px;
+    font-size: 14px;
+}
+
+.center {
+    text-align: center;
+}
+
+.center .section-description {
+    margin: auto;
+}
+
+/* ABOUT */
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 55px;
+}
+
+.about-text p {
+    font-size: 14px;
+    color: var(--muted);
+    margin-bottom: 16px;
+}
+
+.about-image {
+    min-height: 380px;
+    border-radius: 9px;
+    overflow: hidden;
+    position: relative;
+
+    background:
+    linear-gradient(0deg,rgba(5,45,90,.2),transparent),
+    url("https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1000&q=85")
+    center/cover;
+}
+
+.about-image::after {
+    content: "DIGITAL CONNECTIVITY";
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    padding: 12px 17px;
+    color: white;
+    background: var(--blue);
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+/* TOPICS */
+
+.topics {
+    background: var(--background);
+}
+
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 22px;
+    margin-top: 42px;
+}
+
+.card {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    overflow: hidden;
+    transition: .25s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow);
+}
+
+.card-image {
+    height: 190px;
+    overflow: hidden;
+    background: var(--blue);
+}
+
+.card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: .4s;
+}
+
+.card:hover .card-image img {
+    transform: scale(1.05);
+}
+
+.card-content {
+    padding: 23px;
+}
+
+.card-content h3 {
+    font-size: 17px;
+    color: var(--blue);
+    margin-bottom: 10px;
+}
+
+.card-content p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+/* TECHNOLOGY TOPICS */
+
+.technology-grid {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 17px;
+    margin-top: 38px;
+}
+
+.tech-card {
+    padding: 25px 17px;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    text-align: center;
+    transition: .2s;
+}
+
+.tech-card:hover {
+    border-color: var(--turquoise);
+    background: #F4FFFF;
+}
+
+.tech-icon {
+    font-size: 29px;
+    margin-bottom: 12px;
+}
+
+.tech-card h3 {
+    font-size: 14px;
+    color: var(--blue);
+    margin-bottom: 7px;
+}
+
+.tech-card p {
+    font-size: 11px;
+    color: var(--muted);
+}
+
+/* DIGITAL SECTION */
+
+.digital {
+    background: var(--blue-dark);
+    color: white;
+}
+
+.digital .section-title {
+    color: white;
+}
+
+.digital .section-description {
+    color: #C9DFEF;
+}
+
+.digital-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+    margin-top: 38px;
+}
+
+.digital-item {
+    padding: 26px;
+    border: 1px solid rgba(255,255,255,.17);
+    border-radius: 7px;
+    background: rgba(255,255,255,.045);
+}
+
+.digital-item span {
+    color: #42DCE1;
+    font-size: 25px;
+}
+
+.digital-item h3 {
+    margin: 13px 0 8px;
+    font-size: 16px;
+}
+
+.digital-item p {
+    color: #C5D9E9;
+    font-size: 13px;
+}
+
+/* INFORMATION */
+
+.information-box {
+    background: var(--background);
+    border-left: 4px solid var(--turquoise);
+    padding: 28px;
+    border-radius: 5px;
+    margin-top: 35px;
+}
+
+.information-box h3 {
+    color: var(--blue);
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+
+.information-box p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+/* CONTACT */
+
+.contact {
+    background: var(--background);
+}
+
+.contact-panel {
+    max-width: 780px;
+    margin: 35px auto 0;
+    padding: 35px;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    text-align: center;
+}
+
+.contact-panel h3 {
+    color: var(--blue);
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.contact-panel p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* POLICIES */
+
+.legal {
+    padding: 65px 0;
+}
+
+.legal details {
+    border-bottom: 1px solid var(--border);
+    padding: 17px 0;
+}
+
+.legal summary {
+    cursor: pointer;
+    color: var(--blue);
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.legal details p,
+.legal details ul {
+    color: var(--muted);
+    font-size: 13px;
+    margin-top: 13px;
+}
+
+.legal details ul {
+    padding-left: 22px;
+}
+
+/* FOOTER */
+
+footer {
+    background: #06366C;
+    color: white;
+    padding: 48px 0 20px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr;
+    gap: 40px;
+    padding-bottom: 35px;
+}
+
+.footer-logo {
+    font-size: 20px;
+    font-weight: 900;
+}
+
+.footer-logo span {
+    color: #39D8DC;
+}
+
+.footer-description {
+    color: #B8D2E5;
+    font-size: 12px;
+    max-width: 340px;
+    margin-top: 14px;
+}
+
+.footer-column h3 {
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.footer-column a {
+    display: block;
+    color: #B8D2E5;
+    font-size: 12px;
+    margin: 9px 0;
+}
+
+.footer-column a:hover {
+    color: white;
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255,255,255,.15);
+    padding-top: 19px;
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    flex-wrap: wrap;
+    color: #A9C4D9;
+    font-size: 11px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px) {
+    .nav-links {
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 11px;
+    }
+
+    .technology-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+
+@media(max-width:700px) {
+
+    .topbar-content {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .topbar-content span:last-child {
+        display: none;
+    }
+
+    .navbar {
+        min-height: 68px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        position: absolute;
+        top: 68px;
+        left: 0;
+        width: 100%;
+        background: white;
+        padding: 12px 5% 22px;
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        box-shadow: 0 10px 20px rgba(0,0,0,.08);
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-links li {
+        border-bottom: 1px solid var(--border);
+    }
+
+    .nav-links a {
+        display: block;
+        padding: 13px 5px;
+        font-size: 13px;
+    }
+
+    .language {
+        margin-right: 4px;
+    }
+
+    .hero {
+        min-height: 490px;
+        background-position: 60% center;
+    }
+
+    .hero-content {
+        padding: 75px 0;
+    }
+
+    .hero h1 {
+        font-size: 41px;
+    }
+
+    .hero-description {
+        font-size: 14px;
+    }
+
+    .info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .info-item {
+        padding: 17px 10px;
+        border-right: none;
+        border-bottom: 1px solid var(--border);
+    }
+
+    section {
+        padding: 62px 0;
+    }
+
+    .about-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-image {
+        min-height: 280px;
+    }
+
+    .cards-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .card-image {
+        height: 210px;
+    }
+
+    .digital-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 27px;
+    }
+
+    .contact-panel {
+        padding: 25px 18px;
+    }
+}
+
+@media(max-width:400px) {
+    .logo-name {
+        font-size: 14px;
+    }
+
+    .logo-symbol {
+        width: 39px;
+        height: 39px;
+    }
+
+    .language {
+        font-size: 10px;
+        padding: 8px;
+    }
+
+    .hero h1 {
+        font-size: 35px;
+    }
+
+    .technology-grid {
+        gap: 10px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+
+<div class="topbar">
+    <div class="container topbar-content">
+        <span>Argentina · Internet, technology and digital connectivity</span>
+        <span>Independent informational website</span>
+    </div>
+</div>
+
+<!-- HEADER -->
+
+<header>
+    <div class="container navbar">
+
+        <a href="#inicio" class="logo">
+            <div class="logo-symbol">A</div>
+
+            <div>
+                <div class="logo-name">
+                    ARGENTINA EN LÍNEA
+                    <span>INTERNET SUPER</span>
+                </div>
+
+                <span class="logo-subtitle">
+                    TECHNOLOGY AND CONNECTIVITY
+                </span>
+            </div>
+        </a>
+
+        <button
+            class="menu-toggle"
+            id="menuToggle"
+            aria-label="Open menu"
+            aria-expanded="false"
+            aria-controls="navLinks">
+            ☰
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#inicio">Home</a></li>
+            <li><a href="#nosotros">About</a></li>
+            <li><a href="#temas">Topics</a></li>
+            <li><a href="#tecnologia">Technology</a></li>
+            <li><a href="#informacion">Information</a></li>
+            <li><a href="#contacto">Contact</a></li>
+        </ul>
+
+        <a href="index.html?lang=es" class="language">
+            ESPAÑOL ↗
+        </a>
+
+    </div>
+</header>
+
+<main>
+
+<!-- HERO -->
+
+<section class="hero" id="inicio">
+    <div class="container">
+
+        <div class="hero-content">
+
+            <div class="eyebrow">
+                Technology · Information · Connectivity
+            </div>
+
+            <h1>
+                Discover the world of
+                <span>digital connectivity</span>
+            </h1>
+
+            <p class="hero-description">
+                An informational resource dedicated to internet
+                technology, digital communication, connectivity
+                and the evolution of online services in Argentina.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#temas" class="btn btn-primary">
+                    Explore topics
+                </a>
+
+                <a href="#nosotros" class="btn btn-outline">
+                    About this website
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- INFORMATION STRIP -->
+
+<div class="info-strip">
+    <div class="container info-grid">
+
+        <div class="info-item">
+            <div class="info-icon">◎</div>
+            <div>
+                <strong>Internet technology</strong>
+                <small>Digital connectivity information</small>
+            </div>
+        </div>
+
+        <div class="info-item">
+            <div class="info-icon">⌘</div>
+            <div>
+                <strong>Digital communication</strong>
+                <small>Networks and communication systems</small>
+            </div>
+        </div>
+
+        <div class="info-item">
+            <div class="info-icon">▦</div>
+            <div>
+                <strong>Online technology</strong>
+                <small>Knowledge and digital resources</small>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<!-- ABOUT -->
+
+<section id="nosotros">
+    <div class="container about-grid">
+
+        <div class="about-text">
+
+            <div class="section-label">
+                About this website
+            </div>
+
+            <h2 class="section-title">
+                Information about internet and digital technology
+            </h2>
+
+            <p>
+                Argentina en Línea Internet Super is an independent
+                informational website focused on internet technology,
+                connectivity and digital communication.
+            </p>
+
+            <p>
+                The website provides general educational content
+                about networks, broadband technologies, wireless
+                communication and the development of digital services.
+            </p>
+
+            <p>
+                Its purpose is to make technology-related information
+                accessible and easier to understand for visitors
+                interested in the digital world.
+            </p>
+
+            <a href="#informacion" class="btn btn-primary">
+                Learn more
+            </a>
+
+        </div>
+
+        <div
+            class="about-image"
+            role="img"
+            aria-label="Illustration of digital connectivity">
+        </div>
+
+    </div>
+</section>
+
+<!-- TOPICS -->
+
+<section class="topics" id="temas">
+
+    <div class="container">
+
+        <div class="center">
+
+            <div class="section-label">
+                Informational topics
+            </div>
+
+            <h2 class="section-title">
+                Explore the world of connectivity
+            </h2>
+
+            <p class="section-description">
+                Learn about different technologies and concepts
+                related to internet access and digital communication.
+            </p>
+
+        </div>
+
+        <div class="cards-grid">
+
+            <article class="card">
+
+                <div class="card-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=850&q=80"
+                        alt="Internet network infrastructure"
+                        loading="lazy">
+                </div>
+
+                <div class="card-content">
+                    <h3>Internet infrastructure</h3>
+
+                    <p>
+                        General information about the infrastructure,
+                        equipment and systems that make internet
+                        connectivity possible.
+                    </p>
+                </div>
+
+            </article>
+
+            <article class="card">
+
+                <div class="card-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=850&q=80"
+                        alt="Digital communication and technology"
+                        loading="lazy">
+                </div>
+
+                <div class="card-content">
+                    <h3>Digital communication</h3>
+
+                    <p>
+                        Explore communication technologies,
+                        digital platforms and the exchange
+                        of information online.
+                    </p>
+                </div>
+
+            </article>
+
+            <article class="card">
+
+                <div class="card-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=850&q=80"
+                        alt="Wireless digital technology"
+                        loading="lazy">
+                </div>
+
+                <div class="card-content">
+                    <h3>Wireless connectivity</h3>
+
+                    <p>
+                        Learn about wireless networks,
+                        Wi-Fi technology and the principles
+                        of modern digital communication.
+                    </p>
+                </div>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- TECHNOLOGY -->
+
+<section id="tecnologia">
+
+    <div class="container">
+
+        <div class="center">
+
+            <div class="section-label">
+                Digital technology
+            </div>
+
+            <h2 class="section-title">
+                Key areas of internet technology
+            </h2>
+
+            <p class="section-description">
+                Explore some of the main concepts used
+                in modern connectivity and communication systems.
+            </p>
+
+        </div>
+
+        <div class="technology-grid">
+
+            <article class="tech-card">
+                <div class="tech-icon">◎</div>
+                <h3>Broadband</h3>
+                <p>
+                    General concepts about high-speed
+                    internet connections.
+                </p>
+            </article>
+
+            <article class="tech-card">
+                <div class="tech-icon">◉</div>
+                <h3>Fiber optics</h3>
+                <p>
+                    Information about optical fiber
+                    and data transmission.
+                </p>
+            </article>
+
+            <article class="tech-card">
+                <div class="tech-icon">⌁</div>
+                <h3>Wi-Fi networks</h3>
+                <p>
+                    Learn about wireless networks
+                    and local connectivity.
+                </p>
+            </article>
+
+            <article class="tech-card">
+                <div class="tech-icon">▦</div>
+                <h3>Digital systems</h3>
+                <p>
+                    Technology concepts related
+                    to online platforms and systems.
+                </p>
+            </article>
+
+            <article class="tech-card">
+                <div class="tech-icon">⇄</div>
+                <h3>Data transmission</h3>
+                <p>
+                    General information about how
+                    digital information travels.
+                </p>
+            </article>
+
+            <article class="tech-card">
+                <div class="tech-icon">⌘</div>
+                <h3>Network infrastructure</h3>
+                <p>
+                    An introduction to the systems
+                    behind digital connectivity.
+                </p>
+            </article>
+
+            <article class="tech-card">
+                <div class="tech-icon">◇</div>
+                <h3>Cybersecurity</h3>
+                <p>
+                    Basic information about online
+                    security and digital protection.
+                </p>
+            </article>
+
+            <article class="tech-card">
+                <div class="tech-icon">◌</div>
+                <h3>Cloud technology</h3>
+                <p>
+                    Learn about cloud computing
+                    and online data resources.
+                </p>
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- DIGITAL INFORMATION -->
+
+<section class="digital">
+
+    <div class="container">
+
+        <div class="section-label">
+            Understanding digital technology
+        </div>
+
+        <h2 class="section-title">
+            The evolution of digital connectivity
+        </h2>
+
+        <p class="section-description">
+            Digital technology continues to transform
+            the way people communicate, access information
+            and interact with online resources.
+        </p>
+
+        <div class="digital-grid">
+
+            <article class="digital-item">
+                <span>01</span>
+
+                <h3>Internet development</h3>
+
+                <p>
+                    General information about the evolution
+                    of the internet and its technological foundations.
+                </p>
+            </article>
+
+            <article class="digital-item">
+                <span>02</span>
+
+                <h3>Modern communication</h3>
+
+                <p>
+                    Explore how communication networks
+                    support digital interaction.
+                </p>
+            </article>
+
+            <article class="digital-item">
+                <span>03</span>
+
+                <h3>Digital transformation</h3>
+
+                <p>
+                    Learn about the role of technology
+                    in everyday activities and organizations.
+                </p>
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- GENERAL INFORMATION -->
+
+<section id="informacion">
+
+    <div class="container">
+
+        <div class="section-label">
+            General information
+        </div>
+
+        <h2 class="section-title">
+            An independent digital information resource
+        </h2>
+
+        <p class="section-description">
+            This website is dedicated to sharing general
+            information about internet technology,
+            telecommunications and digital connectivity.
+        </p>
+
+        <div class="information-box">
+
+            <h3>Purpose of this website</h3>
+
+            <p>
+                Argentina en Línea Internet Super is an informational
+                and educational resource. Its content is intended
+                to explain general concepts related to internet
+                infrastructure, communication networks and digital
+                technologies. The website does not operate as an
+                internet service provider, telecommunications operator
+                or online service marketplace.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact" id="contacto">
+
+    <div class="container">
+
+        <div class="center">
+
+            <div class="section-label">
+                Contact information
+            </div>
+
+            <h2 class="section-title">
+                About communication with this website
+            </h2>
+
+            <p class="section-description">
+                Information about the purpose and operation
+                of this independent website.
+            </p>
+
+        </div>
+
+        <div class="contact-panel">
+
+            <h3>Argentina en Línea Internet Super</h3>
+
+            <p>
+                This website is an informational resource.
+                It does not currently provide an online
+                registration or service-request system.
+            </p>
+
+            <p style="margin-top:15px;font-size:12px">
+                No physical address, telephone number
+                or contact details are published unless
+                they are officially established and verified.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- POLICIES -->
+
+<section class="legal" id="politicas">
+
+    <div class="container">
+
+        <div class="section-label">
+            Transparency and legal information
+        </div>
+
+        <h2 class="section-title">
+            Policies and website conditions
+        </h2>
+
+        <p class="section-description">
+            Information about privacy, cookies,
+            website usage and transparency.
+        </p>
+
+        <details>
+            <summary>Privacy policy</summary>
+
+            <p>
+                Argentina en Línea Internet Super respects
+                the privacy of visitors and aims to provide
+                transparent information about its website.
+            </p>
+
+            <p>
+                This version of the website does not include
+                user registration, account creation,
+                payment forms or its own personal-data
+                collection forms.
+            </p>
+
+            <p>
+                If third-party services are introduced,
+                such as analytics, advertising or geolocation,
+                the relevant data processing practices,
+                purposes, providers and applicable rights
+                must be disclosed in this policy.
+            </p>
+
+            <p>
+                Visitors should review the privacy policies
+                of external services when interacting
+                with third-party resources.
+            </p>
+
+        </details>
+
+        <details>
+            <summary>Cookie policy</summary>
+
+            <p>
+                This website does not intentionally set
+                its own advertising or tracking cookies
+                in this version.
+            </p>
+
+            <p>
+                External resources, embedded content
+                or third-party services may use cookies
+                or similar technologies under their
+                own policies.
+            </p>
+
+            <p>
+                If analytics or advertising technologies
+                are implemented, this policy must be updated
+                and any legally required consent mechanisms
+                must be provided.
+            </p>
+
+        </details>
+
+        <details>
+            <summary>Terms and conditions of use</summary>
+
+            <p>
+                The content published on this website
+                is provided for general informational
+                and educational purposes.
+            </p>
+
+            <p>
+                Visitors may consult the information
+                for personal and educational purposes.
+                They are responsible for evaluating
+                the relevance of information to their
+                individual circumstances.
+            </p>
+
+            <p>
+                Unauthorized reproduction or distribution
+                of third-party protected content is not permitted.
+            </p>
+
+        </details>
+
+        <details>
+            <summary>Independent website disclosure</summary>
+
+            <p>
+                Argentina en Línea Internet Super is an
+                independent informational website.
+            </p>
+
+            <p>
+                Unless expressly stated and verifiable,
+                this website is not affiliated with,
+                endorsed by or officially connected
+                to internet providers, telecommunications
+                companies, technology manufacturers
+                or government institutions.
+            </p>
+
+            <p>
+                References to brands, technologies
+                or products are for descriptive
+                and informational purposes only.
+            </p>
+
+        </details>
+
+        <details>
+            <summary>Advertising and transparency</summary>
+
+            <p>
+                Any advertising displayed on this website
+                must be clearly distinguishable from
+                editorial and informational content.
+            </p>
+
+            <p>
+                Sponsored content, if introduced,
+                must be identified transparently.
+                Advertising must not be presented
+                as an official notice or independent
+                recommendation when it is paid content.
+            </p>
+
+        </details>
+
+        <details>
+            <summary>Accuracy of information</summary>
+
+            <p>
+                Technology changes over time.
+                Information published on this website
+                may be updated when necessary.
+            </p>
+
+            <p>
+                Technical characteristics and service
+                conditions can vary according to
+                providers, technologies, locations
+                and equipment.
+            </p>
+
+        </details>
+
+    </div>
+
+</section>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer>
+
+    <div class="container">
+
+        <div class="footer-grid">
+
+            <div>
+
+                <div class="footer-logo">
+                    ARGENTINA EN LÍNEA
+                    <span>INTERNET SUPER</span>
+                </div>
+
+                <p class="footer-description">
+                    An independent informational website
+                    about internet technology, connectivity,
+                    telecommunications and digital resources.
+                </p>
+
+            </div>
+
+            <div class="footer-column">
+
+                <h3>Navigation</h3>
+
+                <a href="#inicio">Home</a>
+                <a href="#nosotros">About</a>
+                <a href="#temas">Topics</a>
+                <a href="#tecnologia">Technology</a>
+                <a href="#informacion">Information</a>
+
+            </div>
+
+            <div class="footer-column">
+
+                <h3>Website information</h3>
+
+                <a href="#politicas">Privacy policy</a>
+                <a href="#politicas">Cookie policy</a>
+                <a href="#politicas">Terms of use</a>
+                <a href="#politicas">Transparency</a>
+                <a href="index.html?lang=es">Spanish version</a>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <span>
+                © <span id="year"></span>
+                Argentina en Línea Internet Super.
+            </span>
+
+            <span>
+                Argentina · Digital technology and connectivity
+            </span>
+
+        </div>
+
+    </div>
+
+</footer>
+
+<script>
+
+// RESPONSIVE MENU
+
+const menuToggle = document.getElementById("menuToggle");
+const navLinks = document.getElementById("navLinks");
+
+menuToggle.addEventListener("click", () => {
+
+    const isOpen = navLinks.classList.toggle("active");
+
+    menuToggle.setAttribute(
+        "aria-expanded",
+        String(isOpen)
+    );
+
+    menuToggle.setAttribute(
+        "aria-label",
+        isOpen ? "Close menu" : "Open menu"
+    );
+
+    menuToggle.textContent = isOpen ? "✕" : "☰";
+
+});
+
+// CLOSE MOBILE MENU WHEN A LINK IS CLICKED
+
+document.querySelectorAll(".nav-links a").forEach(link => {
+
+    link.addEventListener("click", () => {
+
+        navLinks.classList.remove("active");
+
+        menuToggle.setAttribute(
+            "aria-expanded",
+            "false"
+        );
+
+        menuToggle.setAttribute(
+            "aria-label",
+            "Open menu"
+        );
+
+        menuToggle.textContent = "☰";
+
+    });
+
+});
+
+// AUTOMATIC YEAR
+
+document.getElementById("year").textContent =
+    new Date().getFullYear();
+
+// SAVE MANUAL LANGUAGE PREFERENCE
+
+document.querySelector(".language").addEventListener("click", () => {
+
+    try {
+        sessionStorage.setItem(
+            "argentina_internet_language",
+            "es"
+        );
+    } catch (error) {}
+
+});
+
+</script>
+
+</body>
+</html>
